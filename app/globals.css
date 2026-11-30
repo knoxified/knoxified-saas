@@ -1,2 +1,23 @@
 @import "tailwindcss";
 @plugin "@tailwindcss/typography";
+/* ---- Site header: neon sweep line and mobile menu entrance ---- */
+@keyframes kx-sweep {
+  0%   { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+@keyframes kx-menu-in {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.kx-neon-line {
+  height: 1px;
+  background: linear-gradient(90deg, rgba(34,211,238,0) 0%, #22d3ee 20%, #3b82f6 45%, #8b5cf6 70%, rgba(139,92,246,0) 100%);
+  background-size: 200% 100%;
+  animation: kx-sweep 7s linear infinite;
+  box-shadow: 0 0 14px 1px rgba(34, 211, 238, 0.35);
+}
+.kx-menu-in { animation: kx-menu-in 180ms ease-out; }
+@media (prefers-reduced-motion: reduce) {
+  .kx-neon-line { animation: none; background-position: 50% 50%; }
+  .kx-menu-in { animation: none; }
+}
