@@ -31,11 +31,11 @@ export default function ProofPulsePage() {
             Automated Review Collection
           </h1>
           <p className="text-xl font-medium text-cyan-400 mb-6">
-            Triggers review requests to satisfied customers automatically after successful transactions or services.
+            Asks every customer for an honest review a day or two after their appointment, and alerts you to unhappy customers so you can make it right.
           </p>
           <div className="text-lg text-slate-400 mb-10 leading-relaxed space-y-4">
             <p>
-              A reputation engine that passively builds your 5-star profile while you focus on operations.
+              A reputation engine that asks every customer for an honest review after the visit, and helps you fix problems early.
             </p>
           </div>
           
@@ -63,7 +63,7 @@ export default function ProofPulsePage() {
          <h2 className="text-3xl md:text-4xl font-bold text-slate-50 mb-12 text-center tracking-tight">🚀 Key Capabilities</h2>
          
          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {["Initiates requests via SMS or email post-service","Routes happy customers to Google, Yelp, or Trustpilot","Diverts negative feedback to private internal forms","Follows up once if the initial request is ignored","Syncs new public reviews into a central dashboard","Alerts management instantly to low-star ratings"].map((feature, idx) => (
+            {["Sends review requests by SMS or email 1 to 7 days after the appointment (you choose)","Sends every customer to your Google, Yelp or Trustpilot review page, whatever they rate","Offers customers who rate you low a private way to tell you what went wrong","Alerts you right away to low-star ratings","Tracks ratings, review-link clicks and feedback in your dashboard","Sends from your own number or connected mailbox"].map((feature, idx) => (
               <div key={idx} className="flex items-start gap-4 p-6 bg-slate-800/40 rounded-2xl border border-slate-700/50 hover:bg-slate-800/80 transition-colors">
                 <CheckCircle2 className="w-6 h-6 text-cyan-500 shrink-0 mt-0.5" />
                 <p className="text-slate-300 leading-relaxed text-sm">{feature}</p>
@@ -77,7 +77,7 @@ export default function ProofPulsePage() {
         <div className="p-8 md:p-12 rounded-3xl bg-slate-800/40 backdrop-blur-sm border border-slate-700/50 relative overflow-hidden">
            <h3 className="text-3xl font-bold text-slate-50 mb-6 relative z-10">Role Overview</h3>
            <p className="text-slate-400 text-lg leading-relaxed mb-6 relative z-10">
-             A reputation engine that passively builds your 5-star profile while you focus on operations.
+             A reputation engine that asks every customer for an honest review after the visit, and helps you fix problems early.
            </p>
            <p className="text-slate-400 text-lg leading-relaxed mb-6 relative z-10">
              By delegating this specific task to an automation, you remove human error, eliminate delays, and ensure consistent execution at scale.
@@ -88,7 +88,7 @@ export default function ProofPulsePage() {
            <h3 className="text-3xl font-bold text-slate-50 mb-6 relative z-10">📊 Why Businesses Love It</h3>
            
            <div className="space-y-6 mb-8 relative z-10">
-            {["Rapid review growth","Protection from negative public feedback","Improved local SEO"].map((benefit, idx) => (
+            {["More reviews from real customers","Catch unhappy customers early","Improved local SEO"].map((benefit, idx) => (
               <div key={idx} className="flex items-center gap-4">
                  <div className="w-16 flex justify-center shrink-0">
                    <CheckCircle2 className="w-8 h-8 text-emerald-400" />

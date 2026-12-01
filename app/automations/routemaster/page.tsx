@@ -31,7 +31,7 @@ export default function RouteMasterPage() {
             Dispatch Routing Automation
           </h1>
           <p className="text-xl font-medium text-cyan-400 mb-6">
-            Optimizes field service and delivery routes based on location, traffic, and schedule.
+            Plans the best driving order for your stops. Your voice agent collects the addresses on the call, or you plan routes from the dashboard.
           </p>
           <div className="text-lg text-slate-400 mb-10 leading-relaxed space-y-4">
             <p>
@@ -63,7 +63,7 @@ export default function RouteMasterPage() {
          <h2 className="text-3xl md:text-4xl font-bold text-slate-50 mb-12 text-center tracking-tight">🚀 Key Capabilities</h2>
          
          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {["Calculates the most time-efficient multi-stop routes","Assigns jobs to the closest available field worker","Adjusts schedules dynamically if a job runs late","Sends route maps directly to driver mobile devices","Tracks driver progress natively via GPS integrations","Optimizes for fuel efficiency and reduced drive time"].map((feature, idx) => (
+            {["Finds the most time-efficient order for up to 8 stops","Your voice agent asks the caller for the start and the stops during the call","Shows drive time and distance for every leg of the route","Optional return to the starting point","Shareable route page with an Open in Google Maps button","Saves every route in your dashboard history (typical driving times, no live traffic)"].map((feature, idx) => (
               <div key={idx} className="flex items-start gap-4 p-6 bg-slate-800/40 rounded-2xl border border-slate-700/50 hover:bg-slate-800/80 transition-colors">
                 <CheckCircle2 className="w-6 h-6 text-cyan-500 shrink-0 mt-0.5" />
                 <p className="text-slate-300 leading-relaxed text-sm">{feature}</p>

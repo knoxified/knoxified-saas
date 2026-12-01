@@ -251,7 +251,7 @@ export default function LogisticsSystemPage() {
   {
     "title": "RouteMaster",
     "icon": "🗺️",
-    "description": "Optimizes field service and delivery routes based on location, traffic, and schedule.",
+    "description": "Plans the best driving order for your stops. Your voice agent collects the addresses on the call, or you plan routes from the dashboard.",
     "href": "/automations/routemaster"
   },
   {

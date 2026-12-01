@@ -248,7 +248,7 @@ export default function PlumbingSystemPage() {
   {
     "title": "RouteMaster",
     "icon": "🗺️",
-    "description": "Optimizes field service and delivery routes based on location, traffic, and schedule.",
+    "description": "Plans the best driving order for your stops. Your voice agent collects the addresses on the call, or you plan routes from the dashboard.",
     "href": "/automations/routemaster"
   },
   {
@@ -260,7 +260,7 @@ export default function PlumbingSystemPage() {
   {
     "title": "ProofPulse",
     "icon": "⭐",
-    "description": "Triggers review requests to satisfied customers automatically after successful transactions or services.",
+    "description": "Asks every customer for an honest review a day or two after their appointment, and alerts you to unhappy customers so you can make it right.",
     "href": "/automations/proofpulse"
   }
 ]} />
