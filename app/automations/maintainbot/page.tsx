@@ -33,7 +33,7 @@ export default function MaintainBotPage() {
           </p>
           <div className="text-lg text-slate-400 mb-10 leading-relaxed space-y-4">
             <p>
-              Triage repair requests in real-time without human intervention. MaintainBot assesses issues reported by tenants, categorizes emergencies vs. standard repairs, assigns the correct pre-approved contract vendor, and texts all parties the schedule instantly.
+              Triage repair requests in real-time without human intervention. MaintainBot assesses issues reported by tenants, categorizes emergencies vs. standard repairs, texts the matching vendor from your own list, confirms with the tenant and alerts you right away for emergencies.
             </p>
           </div>
           

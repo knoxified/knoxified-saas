@@ -77,7 +77,7 @@ export default function AutomationsDirectory() {
   },
   {
     "title": "StatuSync 🚚",
-    "desc": "Keeps clients informed with automated 'on-the-way' notifications and live ETAs.",
+    "desc": "Keeps clients informed with automated 'on-the-way' texts, a live status page and your estimated arrival time.",
     "href": "/automations/statusync"
   },
   {
