@@ -33,7 +33,7 @@ export default function EstiMatePage() {
           </p>
           <div className="text-lg text-slate-400 mb-10 leading-relaxed space-y-4">
             <p>
-              Stop wasting hours driving to jobs that don&apos;t fit your pricing model. EstiMate instantly texts back inbound leads, collects project scope (like square footage or repair type), and emails a branded, professional preliminary quote to qualify buyers before you ever start your truck.
+              Stop wasting hours driving to jobs that don&apos;t fit your pricing model. When a caller asks what a job costs, your agent collects the scope (like square footage or repair type), gives a preliminary price range and typical timeline on the call, and texts a quote page to the caller. It needs no setup: it uses your own prices when you have them and market averages when you don&apos;t.
             </p>
           </div>
           

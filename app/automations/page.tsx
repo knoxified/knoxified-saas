@@ -77,7 +77,7 @@ export default function AutomationsDirectory() {
   },
   {
     "title": "StatuSync 🚚",
-    "desc": "Keeps clients informed with automated 'on-the-way' texts, a live status page and your estimated arrival time.",
+    "desc": "Answers 'where is my technician?' calls from the real booking and texts live status updates when a job is on the way.",
     "href": "/automations/statusync"
   },
   {

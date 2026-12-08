@@ -31,11 +31,11 @@ export default function StatuSyncPage() {
             Automated ETA Updates
           </h1>
           <p className="text-xl font-medium text-cyan-400 mb-6">
-            Keeps clients informed with automated 'on-the-way' texts, a live status page and your estimated arrival time.
+            Answers 'where is my technician?' calls from the real booking and texts live status updates when a job is on the way.
           </p>
           <div className="text-lg text-slate-400 mb-10 leading-relaxed space-y-4">
             <p>
-              Manages customer expectations proactively: customers get a live status page and a text at every step, and callers asking where their technician is get a straight answer from the real job status.
+              Callers asking where their technician is get a straight answer from the real booking, with no guessing. When you mark a job on the way, arriving or complete, the customer is texted a live status link.
             </p>
           </div>
           
@@ -63,7 +63,7 @@ export default function StatuSyncPage() {
          <h2 className="text-3xl md:text-4xl font-bold text-slate-50 mb-12 text-center tracking-tight">🚀 Key Capabilities</h2>
          
          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {["Texts the customer when a job is on the way, arriving and complete","Sends a live status page link with your estimated arrival time","Answers 'where is my technician?' calls from the job's real status","Sends completion confirmations once the job is done","Never guesses an arrival time: it only says what the job record shows","Reduces inbound 'where are you' calls"].map((feature, idx) => (
+            {["Answers 'where is my technician?' calls from the real booking, with no setup","Tells callers their scheduled day and time, and says plainly it can't see live location","Texts the customer a live status link when a job is marked on the way, arriving or complete","Sends completion confirmations once the job is done","Never guesses an arrival time","Reduces inbound 'where are you' calls"].map((feature, idx) => (
               <div key={idx} className="flex items-start gap-4 p-6 bg-slate-800/40 rounded-2xl border border-slate-700/50 hover:bg-slate-800/80 transition-colors">
                 <CheckCircle2 className="w-6 h-6 text-cyan-500 shrink-0 mt-0.5" />
                 <p className="text-slate-300 leading-relaxed text-sm">{feature}</p>
@@ -77,7 +77,7 @@ export default function StatuSyncPage() {
         <div className="p-8 md:p-12 rounded-3xl bg-slate-800/40 backdrop-blur-sm border border-slate-700/50 relative overflow-hidden">
            <h3 className="text-3xl font-bold text-slate-50 mb-6 relative z-10">Role Overview</h3>
            <p className="text-slate-400 text-lg leading-relaxed mb-6 relative z-10">
-             Manages customer expectations proactively: customers get a live status page and a text at every step, and callers asking where their technician is get a straight answer from the real job status.
+             Callers asking where their technician is get a straight answer from the real booking, with no guessing. When you mark a job on the way, arriving or complete, the customer is texted a live status link.
            </p>
            <p className="text-slate-400 text-lg leading-relaxed mb-6 relative z-10">
              By delegating this specific task to an automation, you remove human error, eliminate delays, and ensure consistent execution at scale.

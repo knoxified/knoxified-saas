@@ -33,7 +33,7 @@ export default function LeaseSyncPage() {
           </p>
           <div className="text-lg text-slate-400 mb-10 leading-relaxed space-y-4">
             <p>
-              Kick off automated renewal workflows exactly 90 days prior to a lease end date. LeaseSync gauges resident intent, pushes e-signature lease packages automatically, and prevents units from staying vacant without warning.
+              LeaseSync reaches out to each tenant at 90, 60 and 30 days before their lease ends (you choose the schedule), by text or by email if there is no phone. It records their reply and alerts you the moment someone says they are not renewing, so a unit never goes vacant without warning. It reads your own lease sheet, so there is nothing to retype.
             </p>
           </div>
           
