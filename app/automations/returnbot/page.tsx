@@ -6,7 +6,7 @@ export default function ReturnBotPage() {
     '@context': 'https://schema.org',
     '@type': 'Service',
     name: 'ReturnBot 📦',
-    description: 'Automates the entire RMA and return processing lifecycle.',
+    description: 'Phone Return Intake',
     provider: {
       '@type': 'Organization',
       name: 'Knoxified'
@@ -22,9 +22,9 @@ export default function ReturnBotPage() {
              <Settings className="w-4 h-4" /> ReturnBot 📦
           </div>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-50 mb-6 tracking-tight leading-tight">RMA Processing Automation</h1>
-          <p className="text-xl font-medium text-cyan-400 mb-6">Automates the entire RMA and return processing lifecycle to reduce operational costs.</p>
+          <p className="text-xl font-medium text-cyan-400 mb-6">Takes return and exchange requests by phone, checks them against your return window and flags exceptions for your team.</p>
           <div className="text-lg text-slate-400 mb-10 leading-relaxed space-y-4">
-            <p>From initial customer request to issuing tracking labels and final refund approvals, ReturnBot handles it seamlessly, saving your support team hours of manual work.</p>
+            <p>When a customer calls to return or exchange something, ReturnBot collects the order number, item, purchase date and reason, checks it against your return window if you set one, tells the customer what happens next and alerts your team.</p>
           </div>
           <Link href="/pricing" className="inline-flex px-8 py-4 bg-gradient-to-r from-cyan-500 to-blue-500 hover:from-cyan-400 hover:to-blue-400 text-white font-bold rounded-lg transition-all shadow-[0_0_20px_rgba(6,182,212,0.3)] hover:shadow-[0_0_30px_rgba(6,182,212,0.5)]">
             Deploy ReturnBot
@@ -46,7 +46,7 @@ export default function ReturnBotPage() {
       <div className="mb-24">
          <h2 className="text-3xl md:text-4xl font-bold text-slate-50 mb-12 text-center tracking-tight">🚀 Key Capabilities</h2>
          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {["Checks return requests against your policy rules and flags exceptions for team review", "Auto-generates return shipping labels", "Tracks packages and syncs status updates", "Facilitates instant exchanges to save sales", "Integrates with major logistics carriers", "Notifies warehouse team upon arrival"].map((feature, idx) => (
+            {["Takes return and exchange requests by phone at any hour","Collects the order number, item, purchase date, reason and whether they want a refund or an exchange","Checks the purchase date against your return window, if you set one","Flags requests outside your policy for team review","Gives the customer your return instructions without promising a refund","Alerts your team and keeps every request in one list"].map((feature, idx) => (
               <div key={idx} className="flex items-start gap-4 p-6 bg-slate-800/40 rounded-2xl border border-slate-700/50 hover:bg-slate-800/80 transition-colors">
                 <CheckCircle2 className="w-6 h-6 text-cyan-500 shrink-0 mt-0.5" />
                 <p className="text-slate-300 leading-relaxed text-sm">{feature}</p>
@@ -59,10 +59,10 @@ export default function ReturnBotPage() {
         <div className="p-8 md:p-12 rounded-3xl bg-slate-800/40 backdrop-blur-sm border border-slate-700/50 relative overflow-hidden">
            <h3 className="text-3xl font-bold text-slate-50 mb-6 relative z-10">Role Overview</h3>
            <p className="text-slate-400 text-lg leading-relaxed mb-6 relative z-10">
-             An operational automation that handles the time-consuming logistics of product returns, exchanges, and RMA verifications.
+             An intake assistant that handles the first conversation about a return, so your team only deals with the exceptions.
            </p>
            <p className="text-slate-400 text-lg leading-relaxed mb-6 relative z-10">
-             By delegating this task to an automation, you remove human error, process returns 10x faster, and free your support team to handle complex, high-value inquiries.
+             By delegating the first conversation to an automation, you remove delays and free your support team to handle complex, high-value inquiries.
            </p>
         </div>
 
@@ -70,7 +70,7 @@ export default function ReturnBotPage() {
            <h3 className="text-3xl font-bold text-slate-50 mb-6 relative z-10">📊 Why Brands Love It</h3>
            
            <div className="space-y-6 mb-8 relative z-10">
-            {["Zero manual label generation","Instant policy enforcement","Higher exchange rate vs pure returns"].map((benefit, idx) => (
+            {["Fewer return calls for your team","Consistent policy checks","Exceptions reach you instantly"].map((benefit, idx) => (
               <div key={idx} className="flex items-center gap-4">
                  <div className="w-16 flex justify-center shrink-0">
                    <CheckCircle2 className="w-8 h-8 text-emerald-400" />

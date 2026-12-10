@@ -7,7 +7,7 @@ export default function ClaimBotPage() {
     '@context': 'https://schema.org',
     '@type': 'Service',
     name: 'ClaimBot 🛡️',
-    description: 'Claims Data Extraction',
+    description: 'Phone Claim Intake',
     provider: {
       '@type': 'Organization',
       name: 'Knoxified'
@@ -31,11 +31,11 @@ export default function ClaimBotPage() {
             Claims Data Extraction
           </h1>
           <p className="text-xl font-medium text-cyan-400 mb-6">
-            Automatically extracts and structures data from forms and images to accelerate processing.
+            Takes first notice of loss by phone: collects policy details and incident facts and alerts your claims team.
           </p>
           <div className="text-lg text-slate-400 mb-10 leading-relaxed space-y-4">
             <p>
-              A high-speed data entry clerk that digitizes paperwork flawlessly and instantly.
+              A calm claims intake assistant that answers at any hour and hands your team a structured report.
             </p>
           </div>
           
@@ -63,7 +63,7 @@ export default function ClaimBotPage() {
          <h2 className="text-3xl md:text-4xl font-bold text-slate-50 mb-12 text-center tracking-tight">🚀 Key Capabilities</h2>
          
          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {["Reads structured and unstructured claim forms via OCR","Extracts key fields (names, dates, amounts, policy numbers)","Validates extracted data against internal databases","Outputs sanitized data directly into claims management systems","Flags illegible or incomplete forms immediately","Processes thousands of claims per hour"].map((feature, idx) => (
+            {["Answers claim calls at any hour","Collects the policy number, what happened, when, where and any injuries","Flags serious incidents as urgent and tells callers to contact emergency services when needed","Never says whether a claim is covered or approved","Texts and emails your claims team the details right away","Keeps every claim in one list for your team to review"].map((feature, idx) => (
               <div key={idx} className="flex items-start gap-4 p-6 bg-slate-800/40 rounded-2xl border border-slate-700/50 hover:bg-slate-800/80 transition-colors">
                 <CheckCircle2 className="w-6 h-6 text-cyan-500 shrink-0 mt-0.5" />
                 <p className="text-slate-300 leading-relaxed text-sm">{feature}</p>
@@ -77,7 +77,7 @@ export default function ClaimBotPage() {
         <div className="p-8 md:p-12 rounded-3xl bg-slate-800/40 backdrop-blur-sm border border-slate-700/50 relative overflow-hidden">
            <h3 className="text-3xl font-bold text-slate-50 mb-6 relative z-10">Role Overview</h3>
            <p className="text-slate-400 text-lg leading-relaxed mb-6 relative z-10">
-             A high-speed data entry clerk that digitizes paperwork flawlessly and instantly.
+             A calm claims intake assistant that answers at any hour and hands your team a structured report.
            </p>
            <p className="text-slate-400 text-lg leading-relaxed mb-6 relative z-10">
              By delegating this specific task to an automation, you remove human error, eliminate delays, and ensure consistent execution at scale.
@@ -88,7 +88,7 @@ export default function ClaimBotPage() {
            <h3 className="text-3xl font-bold text-slate-50 mb-6 relative z-10">📊 Why Businesses Love It</h3>
            
            <div className="space-y-6 mb-8 relative z-10">
-            {["10x faster claim intake","Eliminated manual typing errors","Highly scalable processing"].map((benefit, idx) => (
+            {["No missed claim calls","Consistent intake every time","Your team starts with the facts"].map((benefit, idx) => (
               <div key={idx} className="flex items-center gap-4">
                  <div className="w-16 flex justify-center shrink-0">
                    <CheckCircle2 className="w-8 h-8 text-emerald-400" />

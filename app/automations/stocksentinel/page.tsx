@@ -7,7 +7,7 @@ export default function StockSentinelPage() {
     '@context': 'https://schema.org',
     '@type': 'Service',
     name: 'StockSentinel 📦',
-    description: 'Inventory Threshold Alerts',
+    description: 'Stock Sheet Alerts',
     provider: {
       '@type': 'Organization',
       name: 'Knoxified'
@@ -31,11 +31,11 @@ export default function StockSentinelPage() {
             Inventory Threshold Alerts
           </h1>
           <p className="text-xl font-medium text-cyan-400 mb-6">
-            Monitors inventory levels and automatically alerts procurement when stocks drop below critical metrics.
+            Reads your stock sheet, alerts you when items run low, and tells callers whether an item is in stock.
           </p>
           <div className="text-lg text-slate-400 mb-10 leading-relaxed space-y-4">
             <p>
-              Your automated watchdog preventing out-of-stock scenarios that kill revenue.
+              An automated watchdog that reads your stock sheet and warns you before you run out.
             </p>
           </div>
           
@@ -63,7 +63,7 @@ export default function StockSentinelPage() {
          <h2 className="text-3xl md:text-4xl font-bold text-slate-50 mb-12 text-center tracking-tight">🚀 Key Capabilities</h2>
          
          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {["Tracks live inventory counts across multiple warehouses","Calculates dynamic reorder points based on sales velocity","Sends instant Slack or Email alerts when items run low","Predicts stockouts before they happen using trend analysis","Integrates with Shopify, Amazon, and ERP systems","Generates daily 'Top Items to Reorder' reports"].map((feature, idx) => (
+            {["Reads a Google Sheet of your stock, refreshed every hour","Alerts you by text and email when an item runs low or out","Groups everything that ran low into one alert instead of many","Answers callers who ask whether something is in stock, from the sheet","Never tells callers exact quantities","Keeps a live list of every item and its status"].map((feature, idx) => (
               <div key={idx} className="flex items-start gap-4 p-6 bg-slate-800/40 rounded-2xl border border-slate-700/50 hover:bg-slate-800/80 transition-colors">
                 <CheckCircle2 className="w-6 h-6 text-cyan-500 shrink-0 mt-0.5" />
                 <p className="text-slate-300 leading-relaxed text-sm">{feature}</p>
@@ -77,7 +77,7 @@ export default function StockSentinelPage() {
         <div className="p-8 md:p-12 rounded-3xl bg-slate-800/40 backdrop-blur-sm border border-slate-700/50 relative overflow-hidden">
            <h3 className="text-3xl font-bold text-slate-50 mb-6 relative z-10">Role Overview</h3>
            <p className="text-slate-400 text-lg leading-relaxed mb-6 relative z-10">
-             Your automated watchdog preventing out-of-stock scenarios that kill revenue.
+             An automated watchdog that reads your stock sheet and warns you before you run out.
            </p>
            <p className="text-slate-400 text-lg leading-relaxed mb-6 relative z-10">
              By delegating this specific task to an automation, you remove human error, eliminate delays, and ensure consistent execution at scale.
@@ -88,7 +88,7 @@ export default function StockSentinelPage() {
            <h3 className="text-3xl font-bold text-slate-50 mb-6 relative z-10">📊 Why Businesses Love It</h3>
            
            <div className="space-y-6 mb-8 relative z-10">
-            {["Zero surprise out-of-stocks","Optimized cash flow","No more manual counting"].map((benefit, idx) => (
+            {["Fewer surprise stock-outs","Callers get instant answers","No manual checking"].map((benefit, idx) => (
               <div key={idx} className="flex items-center gap-4">
                  <div className="w-16 flex justify-center shrink-0">
                    <CheckCircle2 className="w-8 h-8 text-emerald-400" />

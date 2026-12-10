@@ -32,12 +32,12 @@ export default function AutomationsDirectory() {
   },
   {
     "title": "MemoMind 🧠",
-    "desc": "Automatically transcribes and summarizes meetings, capturing key decisions without manual effort.",
+    "desc": "Turns each phone call into a short memo with a summary, decisions and action items, emailed to you.",
     "href": "/automations/memomind"
   },
   {
     "title": "TaskGen ✅",
-    "desc": "Parses conversations and documents to automatically create and assign tasks in project management tools.",
+    "desc": "Pulls the action items out of your calls and keeps them in one task list so nothing is forgotten.",
     "href": "/automations/taskgen"
   },
   {
@@ -82,17 +82,17 @@ export default function AutomationsDirectory() {
   },
   {
     "title": "ClaimBot 🛡️",
-    "desc": "Automatically extracts and structures data from forms and images to accelerate processing.",
+    "desc": "Takes first notice of loss by phone: collects policy details and incident facts and alerts your claims team.",
     "href": "/automations/claimbot"
   },
   {
     "title": "StockSentinel 📦",
-    "desc": "Monitors inventory levels and automatically alerts procurement when stocks drop below critical metrics.",
+    "desc": "Reads your stock sheet, alerts you when items run low, and tells callers whether an item is in stock.",
     "href": "/automations/stocksentinel"
   },
   {
     "title": "ScreenSync 🤝",
-    "desc": "Organizes incoming resumes against recruiter-defined criteria for human review.",
+    "desc": "Screens job applicants by phone against your role criteria and organizes them for recruiter review.",
     "href": "/automations/screensync"
   },
   {
@@ -107,7 +107,7 @@ export default function AutomationsDirectory() {
   },
   {
     "title": "PulsePay 💳",
-    "desc": "Automatically engages customers whose credit cards decline to recover lost recurring revenue.",
+    "desc": "Follows up automatically on overdue invoices by text and email until they are paid.",
     "href": "/automations/pulsepay"
   },
   {
@@ -137,7 +137,7 @@ export default function AutomationsDirectory() {
   },
   {
     "title": "ReturnBot 📦",
-    "desc": "Automates the entire RMA and return processing lifecycle to reduce operational costs.",
+    "desc": "Takes return and exchange requests by phone, checks them against your return window and flags exceptions for your team.",
     "href": "/automations/returnbot"
   },
   {

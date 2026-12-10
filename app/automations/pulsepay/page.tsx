@@ -7,7 +7,7 @@ export default function PulsePayPage() {
     '@context': 'https://schema.org',
     '@type': 'Service',
     name: 'PulsePay 💳',
-    description: 'Failed Payment Recovery',
+    description: 'Overdue Invoice Follow-Up',
     provider: {
       '@type': 'Organization',
       name: 'Knoxified'
@@ -31,11 +31,11 @@ export default function PulsePayPage() {
             Failed Payment Recovery
           </h1>
           <p className="text-xl font-medium text-cyan-400 mb-6">
-            Automatically engages customers whose credit cards decline to recover lost recurring revenue.
+            Follows up automatically on overdue invoices by text and email until they are paid.
           </p>
           <div className="text-lg text-slate-400 mb-10 leading-relaxed space-y-4">
             <p>
-              A silent collections agent that patches the biggest leak in subscription-based businesses.
+              A polite, persistent collections assistant that chases late payments so you don't have to.
             </p>
           </div>
           
@@ -63,7 +63,7 @@ export default function PulsePayPage() {
          <h2 className="text-3xl md:text-4xl font-bold text-slate-50 mb-12 text-center tracking-tight">🚀 Key Capabilities</h2>
          
          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {["Detects failed Stripe, PayPal, or Braintree transactions instantly","Initiates a polite, automated email sequence to prompt card updates","Sends secure 'update billing' links directly to the customer","Attempts intelligent retries on specific days to maximize success","Pauses accounts if payments remain unrecovered","Alerts the customer success team for high-value account failures"].map((feature, idx) => (
+            {["Watches the invoices you send and notices when one passes its due date","Sends a friendly text first, or an email if there is no phone","Includes a secure link to view and pay the invoice","Follows up again on the days you choose, with a firmer tone each time","Stops the moment the invoice is marked paid","Tells you if an invoice is still unpaid after the final reminder"].map((feature, idx) => (
               <div key={idx} className="flex items-start gap-4 p-6 bg-slate-800/40 rounded-2xl border border-slate-700/50 hover:bg-slate-800/80 transition-colors">
                 <CheckCircle2 className="w-6 h-6 text-cyan-500 shrink-0 mt-0.5" />
                 <p className="text-slate-300 leading-relaxed text-sm">{feature}</p>
@@ -77,7 +77,7 @@ export default function PulsePayPage() {
         <div className="p-8 md:p-12 rounded-3xl bg-slate-800/40 backdrop-blur-sm border border-slate-700/50 relative overflow-hidden">
            <h3 className="text-3xl font-bold text-slate-50 mb-6 relative z-10">Role Overview</h3>
            <p className="text-slate-400 text-lg leading-relaxed mb-6 relative z-10">
-             A silent collections agent that patches the biggest leak in subscription-based businesses.
+             A polite, persistent collections assistant that chases late payments so you don't have to.
            </p>
            <p className="text-slate-400 text-lg leading-relaxed mb-6 relative z-10">
              By delegating this specific task to an automation, you remove human error, eliminate delays, and ensure consistent execution at scale.
@@ -88,7 +88,7 @@ export default function PulsePayPage() {
            <h3 className="text-3xl font-bold text-slate-50 mb-6 relative z-10">📊 Why Businesses Love It</h3>
            
            <div className="space-y-6 mb-8 relative z-10">
-            {["Up to 40% churn recovery","Protects recurring revenue","Requires zero awkward phone calls"].map((benefit, idx) => (
+            {["Faster payments","Fewer awkward chasing calls","Nothing slips through the cracks"].map((benefit, idx) => (
               <div key={idx} className="flex items-center gap-4">
                  <div className="w-16 flex justify-center shrink-0">
                    <CheckCircle2 className="w-8 h-8 text-emerald-400" />

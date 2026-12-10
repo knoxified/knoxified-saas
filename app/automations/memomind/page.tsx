@@ -7,7 +7,7 @@ export default function MemoMindPage() {
     '@context': 'https://schema.org',
     '@type': 'Service',
     name: 'MemoMind 🧠',
-    description: 'AI Meeting Summarizer',
+    description: 'Call Memos',
     provider: {
       '@type': 'Organization',
       name: 'Knoxified'
@@ -31,11 +31,11 @@ export default function MemoMindPage() {
             AI Meeting Summarizer
           </h1>
           <p className="text-xl font-medium text-cyan-400 mb-6">
-            Automatically transcribes and summarizes meetings, capturing key decisions without manual effort.
+            Turns each phone call into a short memo with a summary, decisions and action items, emailed to you.
           </p>
           <div className="text-lg text-slate-400 mb-10 leading-relaxed space-y-4">
             <p>
-              Acts as a digital executive assistant that listens and converts conversations into structured summaries.
+              A digital assistant that reads your phone calls and writes the notes for you.
             </p>
           </div>
           
@@ -63,7 +63,7 @@ export default function MemoMindPage() {
          <h2 className="text-3xl md:text-4xl font-bold text-slate-50 mb-12 text-center tracking-tight">🚀 Key Capabilities</h2>
          
          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {["Transcribes voice and video meetings across Zoom, Meet, and Teams","Generates concise summaries highlighting decisions and priorities","Identifies key stakeholders and attendees","Detects sentiment and urgency of discussions","Generates downloadable reports for post-project retrospectives","Operates 24/7 across time zones"].map((feature, idx) => (
+            {["Reviews each new phone call every hour","Writes a short summary of who called and what they wanted","Lists decisions and anything agreed on the call","Lists the follow-up items your team still has to do","Flags urgent calls and the caller's mood","Emails you one digest and keeps every memo in your dashboard"].map((feature, idx) => (
               <div key={idx} className="flex items-start gap-4 p-6 bg-slate-800/40 rounded-2xl border border-slate-700/50 hover:bg-slate-800/80 transition-colors">
                 <CheckCircle2 className="w-6 h-6 text-cyan-500 shrink-0 mt-0.5" />
                 <p className="text-slate-300 leading-relaxed text-sm">{feature}</p>
@@ -77,7 +77,7 @@ export default function MemoMindPage() {
         <div className="p-8 md:p-12 rounded-3xl bg-slate-800/40 backdrop-blur-sm border border-slate-700/50 relative overflow-hidden">
            <h3 className="text-3xl font-bold text-slate-50 mb-6 relative z-10">Role Overview</h3>
            <p className="text-slate-400 text-lg leading-relaxed mb-6 relative z-10">
-             Acts as a digital executive assistant that listens and converts conversations into structured summaries.
+             A digital assistant that reads your phone calls and writes the notes for you.
            </p>
            <p className="text-slate-400 text-lg leading-relaxed mb-6 relative z-10">
              By delegating this specific task to an automation, you remove human error, eliminate delays, and ensure consistent execution at scale.
@@ -88,7 +88,7 @@ export default function MemoMindPage() {
            <h3 className="text-3xl font-bold text-slate-50 mb-6 relative z-10">📊 Why Businesses Love It</h3>
            
            <div className="space-y-6 mb-8 relative z-10">
-            {["95% fewer lost details","Reclaimed hours of productivity","Consistent record keeping"].map((benefit, idx) => (
+            {["Fewer lost details","Reclaimed hours of note-taking","Consistent record keeping"].map((benefit, idx) => (
               <div key={idx} className="flex items-center gap-4">
                  <div className="w-16 flex justify-center shrink-0">
                    <CheckCircle2 className="w-8 h-8 text-emerald-400" />

@@ -7,7 +7,7 @@ export default function TaskGenPage() {
     '@context': 'https://schema.org',
     '@type': 'Service',
     name: 'TaskGen ✅',
-    description: 'Automated Task Generator',
+    description: 'Call Task List',
     provider: {
       '@type': 'Organization',
       name: 'Knoxified'
@@ -31,11 +31,11 @@ export default function TaskGenPage() {
             Automated Task Generator
           </h1>
           <p className="text-xl font-medium text-cyan-400 mb-6">
-            Parses conversations and documents to automatically create and assign tasks in project management tools.
+            Pulls the action items out of your calls and keeps them in one task list so nothing is forgotten.
           </p>
           <div className="text-lg text-slate-400 mb-10 leading-relaxed space-y-4">
             <p>
-              A tireless project manager that ensures every decision becomes a tracked, assigned, and structured task.
+              A tireless assistant that turns what was promised on calls into a checklist.
             </p>
           </div>
           
@@ -63,7 +63,7 @@ export default function TaskGenPage() {
          <h2 className="text-3xl md:text-4xl font-bold text-slate-50 mb-12 text-center tracking-tight">🚀 Key Capabilities</h2>
          
          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {["Extracts action items from meeting notes and emails","Creates tasks automatically in Trello, Asana, ClickUp, and Jira","Assigns tasks to specific team members based on context","Sets deadlines and priority levels automatically","Syncs task statuses across multiple platforms","Follows up on overdue items via Slack or Teams"].map((feature, idx) => (
+            {["Reads your new phone calls every hour","Pulls out what your team still has to do","Adds each item to one task list in your dashboard","Notes who it is for and when it is due, when the caller said","Lets you tick tasks off or add your own","Emails you when new tasks appear"].map((feature, idx) => (
               <div key={idx} className="flex items-start gap-4 p-6 bg-slate-800/40 rounded-2xl border border-slate-700/50 hover:bg-slate-800/80 transition-colors">
                 <CheckCircle2 className="w-6 h-6 text-cyan-500 shrink-0 mt-0.5" />
                 <p className="text-slate-300 leading-relaxed text-sm">{feature}</p>
@@ -77,7 +77,7 @@ export default function TaskGenPage() {
         <div className="p-8 md:p-12 rounded-3xl bg-slate-800/40 backdrop-blur-sm border border-slate-700/50 relative overflow-hidden">
            <h3 className="text-3xl font-bold text-slate-50 mb-6 relative z-10">Role Overview</h3>
            <p className="text-slate-400 text-lg leading-relaxed mb-6 relative z-10">
-             A tireless project manager that ensures every decision becomes a tracked, assigned, and structured task.
+             A tireless assistant that turns what was promised on calls into a checklist.
            </p>
            <p className="text-slate-400 text-lg leading-relaxed mb-6 relative z-10">
              By delegating this specific task to an automation, you remove human error, eliminate delays, and ensure consistent execution at scale.
@@ -88,7 +88,7 @@ export default function TaskGenPage() {
            <h3 className="text-3xl font-bold text-slate-50 mb-6 relative z-10">📊 Why Businesses Love It</h3>
            
            <div className="space-y-6 mb-8 relative z-10">
-            {["Zero forgotten action items","Seamless task delegation","Higher accountability"].map((benefit, idx) => (
+            {["Fewer forgotten follow-ups","One list instead of scattered notes","Higher accountability"].map((benefit, idx) => (
               <div key={idx} className="flex items-center gap-4">
                  <div className="w-16 flex justify-center shrink-0">
                    <CheckCircle2 className="w-8 h-8 text-emerald-400" />
