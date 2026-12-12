@@ -63,7 +63,7 @@ export default function TaskGenPage() {
          <h2 className="text-3xl md:text-4xl font-bold text-slate-50 mb-12 text-center tracking-tight">🚀 Key Capabilities</h2>
          
          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {["Reads your new phone calls every hour","Pulls out what your team still has to do","Adds each item to one task list in your dashboard","Notes who it is for and when it is due, when the caller said","Lets you tick tasks off or add your own","Emails you when new tasks appear"].map((feature, idx) => (
+            {["Adds a task during the call when a caller asks for a follow-up","Picks up anything else your team still has to do from each call afterwards","Adds each item to one task list in your dashboard","Notes who it is for and when it is due, when the caller said","Lets you tick tasks off or add your own","Emails you when new tasks appear"].map((feature, idx) => (
               <div key={idx} className="flex items-start gap-4 p-6 bg-slate-800/40 rounded-2xl border border-slate-700/50 hover:bg-slate-800/80 transition-colors">
                 <CheckCircle2 className="w-6 h-6 text-cyan-500 shrink-0 mt-0.5" />
                 <p className="text-slate-300 leading-relaxed text-sm">{feature}</p>

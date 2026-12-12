@@ -63,7 +63,7 @@ export default function PulsePayPage() {
          <h2 className="text-3xl md:text-4xl font-bold text-slate-50 mb-12 text-center tracking-tight">🚀 Key Capabilities</h2>
          
          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {["Watches the invoices you send and notices when one passes its due date","Sends a friendly text first, or an email if there is no phone","Includes a secure link to view and pay the invoice","Follows up again on the days you choose, with a firmer tone each time","Stops the moment the invoice is marked paid","Tells you if an invoice is still unpaid after the final reminder"].map((feature, idx) => (
+            {["Watches the invoices you send and notices when one passes its due date","Sends a friendly text first, or an email if there is no phone","Answers clients who phone asking what they owe, and texts them a secure pay link","Follows up again on the days you choose, with a firmer tone each time","Pauses reminders when a client promises a payment date on the phone, and stops when the invoice is paid","Tells you if an invoice is still unpaid after the final reminder"].map((feature, idx) => (
               <div key={idx} className="flex items-start gap-4 p-6 bg-slate-800/40 rounded-2xl border border-slate-700/50 hover:bg-slate-800/80 transition-colors">
                 <CheckCircle2 className="w-6 h-6 text-cyan-500 shrink-0 mt-0.5" />
                 <p className="text-slate-300 leading-relaxed text-sm">{feature}</p>
