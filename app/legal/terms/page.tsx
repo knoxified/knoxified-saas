@@ -2,6 +2,7 @@ export default function TermsPage() {
   return (
     <div className="container mx-auto px-4 py-24 max-w-4xl">
       <h1 className="text-4xl md:text-5xl font-bold text-slate-50 mb-8 tracking-tight">Terms &amp; Conditions</h1>
+      <p className="text-slate-500 text-sm mb-8 italic">Last Updated: December 16, 2026</p>
       <div className="prose prose-invert prose-lg text-slate-300 max-w-none">
         
         <p>Welcome to Knoxified.</p>
@@ -18,7 +19,7 @@ export default function TermsPage() {
           <li><strong>1.2.</strong> &ldquo;Client,&rdquo; &ldquo;User,&rdquo; or &ldquo;Customer&rdquo; refers to any individual, business, or organization using the Services.</li>
           <li><strong>1.3.</strong> &ldquo;Services&rdquo; refers to all software, AI systems, automations, APIs, dashboards, integrations, deployments, consulting, and related offerings provided by Knoxified.</li>
           <li><strong>1.4.</strong> &ldquo;Third-Party Services&rdquo; refers to external providers, APIs, telephony providers, hosting platforms, payment processors, AI model providers, or software not owned by Knoxified.</li>
-          <li><strong>1.5.</strong> &ldquo;Automation Credits&rdquo; refers to the consumable usage unit allocated under a User&apos;s plan, deducted per automation run, voice minute, or other metered action as described in Section 5.</li>
+          <li><strong>1.5.</strong> &ldquo;Automation Credits&rdquo; refers to the consumable usage unit allocated under a User&apos;s plan, deducted per automation run or other metered action as described in Section 5. Voice minutes are metered separately under your plan.</li>
           <li><strong>1.6.</strong> &ldquo;Voice Agent&rdquo; refers to any AI-driven voice system, whether inbound, outbound, or virtual, provided as part of the Services.</li>
         </ul>
 
@@ -43,17 +44,18 @@ export default function TermsPage() {
         <ul className="list-none space-y-4">
           <li><strong>4.1.</strong> Certain Services operate on recurring subscription billing, at the plans, pricing, and limits published on our pricing page at the time of purchase (currently: Starter, Pro, Enterprise, and Custom).</li>
           <li><strong>4.2.</strong> Subscription pricing, limits, usage allowances, and billing intervals may be modified periodically. Material changes affecting an active subscription will be communicated in advance of the next billing cycle.</li>
-          <li><strong>4.3.</strong> By subscribing, Users authorize recurring charges through our payment processor. Payments are handled by third-party payment processors and/or merchants of record that we select from time to time, and the processor may change without affecting your subscription. Your purchase is subject to the applicable processor&apos;s own terms and payment rules in addition to these Terms, and the processor may verify payment details and handle payment-related compliance, billing support, and dispute handling on our behalf.</li>
+          <li><strong>4.3.</strong> By subscribing, Users authorize recurring charges through our payment processor. Payments are handled by third-party payment processors that we select from time to time, and the processor may change without affecting your subscription. Your purchase is subject to the applicable processor&apos;s own terms and payment rules in addition to these Terms, and the processor may verify payment details and handle payment-related compliance, billing support, and dispute handling on our behalf.</li>
           <li><strong>4.4.</strong> Third-party costs including API usage, telephony charges, hosting fees, model usage fees, and infrastructure costs may apply separately and are disclosed at the time of purchase where applicable.</li>
           <li><strong>4.5.</strong> Failure to complete payment may result in suspension, limitation, or termination of Services.</li>
-          <li><strong>4.6.</strong> Users may cancel a subscription at any time through account settings or by contacting <a href="mailto:support@knoxified.org" className="text-cyan-400 hover:text-cyan-300">support@knoxified.org</a>. Cancellation takes effect at the end of the current billing period, and no further charges will be made. Refund eligibility is governed by our Refund Policy.</li>
+          <li><strong>4.6.</strong> Users may cancel a subscription at any time by contacting <a href="mailto:support@knoxified.org" className="text-cyan-400 hover:text-cyan-300">support@knoxified.org</a>. Cancellation takes effect at the end of the current billing period, and no further charges will be made. Refund eligibility is governed by our Refund Policy.</li>
+          <li><strong>4.7.</strong> If a paid plan is not renewed, it ends when the billing period ends. After the grace period shown in your dashboard, the account moves to the free Trial Package with its lower limits, and automations are paused until you renew or choose a plan. Your data is retained as described in Section 14.3.</li>
         </ul>
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">5. Usage Limits and Automation Credits</h2>
         <ul className="list-none space-y-4">
           <li><strong>5.1.</strong> Each plan includes fixed allowances for voice minutes, active automations, and Automation Credits, as published on our pricing page.</li>
           <li><strong>5.2.</strong> Automation Credits, voice minutes, and active automation slots reset at the start of each billing cycle. Unused amounts do not carry over to the next cycle unless expressly stated otherwise for a specific plan.</li>
-          <li><strong>5.3.</strong> Overage beyond plan allowances is not permitted by default; once a limit is reached, the affected feature (e.g., voice calls, automation runs) may be paused until the next billing cycle or until the User upgrades their plan. Knoxified will provide usage warnings at 80% and 95% of plan allowances where technically feasible.</li>
+          <li><strong>5.3.</strong> Overage beyond plan allowances is not permitted by default; once a limit is reached, the affected feature (e.g., voice calls, automation runs) may be paused until the next billing cycle or until the User upgrades their plan. Your current usage and remaining allowance are shown in your dashboard, and Knoxified sends usage warnings in the dashboard and by email when you reach 80% and 95% of your voice minutes or Automation Credits for the billing cycle.</li>
           <li><strong>5.4.</strong> Knoxified reserves the right to throttle, restrict, suspend, or block usage exceeding plan allocations or creating infrastructure risk.</li>
           <li><strong>5.5.</strong> Unlimited or high-allowance plans remain subject to reasonable use protections against abuse, exploitation, automation attacks, or system degradation.</li>
         </ul>
@@ -61,7 +63,7 @@ export default function TermsPage() {
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">6. Trials and Promotional Access</h2>
         <ul className="list-none space-y-4">
           <li><strong>6.1.</strong> Knoxified may offer free trials, promotional access, or temporary feature unlocks, with limits as described on our pricing page (e.g., a 14-day Trial Package with limited voice minutes and Automation Credits).</li>
-          <li><strong>6.2.</strong> Where a trial requires payment details at signup, your subscription will automatically convert to a paid plan at the then-current price upon expiry of the trial period, unless you cancel before the trial ends. We will make reasonable efforts to notify you before this conversion occurs.</li>
+          <li><strong>6.2.</strong> Our free Trial Package does not require payment details at signup and does not convert automatically into a paid plan; you choose whether and when to subscribe. If we ever offer a trial that requires payment details, we will tell you at signup whether and when it converts to a paid plan.</li>
           <li><strong>6.3.</strong> Trial availability, duration, and feature access may be modified or revoked at any time.</li>
           <li><strong>6.4.</strong> Expired trials may result in restricted functionality until a paid subscription is activated.</li>
         </ul>
@@ -135,7 +137,7 @@ export default function TermsPage() {
         <ul className="list-none space-y-4">
           <li><strong>14.1.</strong> Users may stop using the Services at any time.</li>
           <li><strong>14.2.</strong> Knoxified may suspend or terminate Services for violations of these Terms, fraud, abuse, security risks, or non-payment.</li>
-          <li><strong>14.3.</strong> Upon termination, access to certain systems, automations, dashboards, or stored data may be restricted or removed. Knoxified will retain account and usage data for up to 30 days following termination to allow for reactivation or data export requests, after which it may be permanently deleted, except where longer retention is required by law.</li>
+          <li><strong>14.3.</strong> Upon termination, access to certain systems, automations, dashboards, or stored data may be restricted or removed. Knoxified retains account and usage data for up to 60 days following termination or plan expiry to allow for reactivation or data export requests, after which it may be permanently deleted. You may also request deletion at any time by emailing support@knoxified.org, and we will action it within a reasonable time, except where longer retention is required by law.</li>
         </ul>
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">15. Changes to Terms</h2>
