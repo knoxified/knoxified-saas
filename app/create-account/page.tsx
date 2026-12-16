@@ -7,6 +7,7 @@ import Link from 'next/link';
 
 import { Eye, EyeOff } from 'lucide-react';
 import { supabase } from '@/src/lib/supabase';
+import { LEGAL_VERSION } from '@/src/lib/legal-version';
 import { track } from '@/lib/track';
 
 export default function CreateAccountPage() {
@@ -20,6 +21,7 @@ export default function CreateAccountPage() {
   const [isSuccess, setIsSuccess] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
+  const [acceptedTerms, setAcceptedTerms] = useState(false);
 
 
   useEffect(() => {
@@ -65,6 +67,10 @@ export default function CreateAccountPage() {
       track('signup_invalid', { min_length: hasMinLength, number: hasNumber, special: hasSpecialChar, match: passwordsMatch });
       return;
     }
+    if (!acceptedTerms) {
+      setErrorMsg('Please agree to the Terms & Conditions and Privacy Policy to create your account.');
+      return;
+    }
     track('signup_submit');
 
     setIsLoading(true);
@@ -85,6 +91,9 @@ export default function CreateAccountPage() {
           data: {
             ...(refCode ? { ref_code: refCode } : {}),
             ...(visitorId ? { visitor_id: visitorId } : {}),
+            // Record what was accepted and when (kept on the auth user, next to created_at).
+            terms_version: LEGAL_VERSION,
+            terms_accepted_at: new Date().toISOString(),
           },
         },
       });
@@ -341,6 +350,21 @@ export default function CreateAccountPage() {
                  </div>
                </div>
              </div>
+
+             <label className="flex items-start gap-3 mt-2 text-sm text-slate-400 cursor-pointer">
+               <input
+                 type="checkbox"
+                 checked={acceptedTerms}
+                 onChange={(e) => setAcceptedTerms(e.target.checked)}
+                 className="mt-0.5 h-4 w-4 shrink-0 accent-cyan-500"
+               />
+               <span>
+                 I agree to the{' '}
+                 <a href="/legal/terms" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:text-cyan-300 underline underline-offset-2">Terms &amp; Conditions</a>
+                 {' '}and{' '}
+                 <a href="/legal/privacy" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:text-cyan-300 underline underline-offset-2">Privacy Policy</a>.
+               </span>
+             </label>
 
              <button
                type="submit"
