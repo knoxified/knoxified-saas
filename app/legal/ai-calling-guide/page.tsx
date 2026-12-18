@@ -2,6 +2,7 @@ export default function AICallingGuidePage() {
   return (
     <div className="container mx-auto px-4 py-24 max-w-4xl">
       <h1 className="text-4xl md:text-5xl font-bold text-slate-50 mb-8 tracking-tight">AI Calling Guide</h1>
+      <p className="text-slate-500 text-sm mb-8 italic">Last Updated: December 16, 2026</p>
       <div className="prose prose-invert prose-lg text-slate-300 max-w-none">
         <p>
           This guide provides practical information for customers configuring Voice Agents for outbound calling. It is general guidance, not legal advice — laws vary by jurisdiction and by how you use the platform, so we encourage speaking with a qualified attorney about your specific use case.
@@ -19,7 +20,7 @@ export default function AICallingGuidePage() {
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">3. Disclose That It&apos;s an AI</h2>
         <p>
-          Where required by applicable law, your Voice Agent should clearly state that the call recipient is speaking with an AI system, early in the call. We recommend including this disclosure in your agent&apos;s opening script regardless of jurisdiction, as a best practice.
+          Where required by applicable law, your Voice Agent should clearly state that the call recipient is speaking with an AI system, early in the call. Knoxified includes a setting for this in Agent Config (&quot;Tell callers they are speaking with an AI&quot;). Many places already require this disclosure and the trend is toward requiring it more widely, so we recommend keeping it on, and including it in your opening script as a best practice regardless of jurisdiction. You can choose to turn it off. If you do, you are responsible for making sure your use is lawful without it, and for any consequences of that choice.
         </p>
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">4. Identify Yourself and Your Business</h2>
@@ -39,7 +40,10 @@ export default function AICallingGuidePage() {
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">7. Call Recording Disclosure</h2>
         <p>
-          Several U.S. states and countries require all parties to consent before a call is recorded (&quot;two-party&quot; or &quot;all-party&quot; consent jurisdictions), and in some of these, recording without disclosure can carry criminal as well as civil liability. If your Voice Agent records calls, Knoxified includes a recording disclosure by default near the start of every call (for example, &quot;this call may be recorded for quality purposes&quot;), regardless of jurisdiction. We recommend leaving this enabled unless you have confirmed with legal counsel that it is unnecessary for your specific use case.
+          Several U.S. states and countries require all parties to consent before a call is recorded (&quot;two-party&quot; or &quot;all-party&quot; consent jurisdictions), and in some of these, recording without disclosure can carry criminal as well as civil liability. Call recording is a setting you control in Agent Config, and it is off unless you turn it on. When recording is on, Knoxified always includes a notice near the start of the call that it may be recorded, and this notice cannot be switched off. You remain responsible for confirming, with legal counsel where needed, that this satisfies the rules in the places where you and your callers are located.
+        </p>
+        <p className="mt-4">
+          Knoxified also saves written transcripts and summaries of calls so you can review them in your dashboard. Some jurisdictions treat transcripts like recordings, so consider your disclosure and consent obligations for them as well.
         </p>
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">7A. The National Do-Not-Call Registry</h2>

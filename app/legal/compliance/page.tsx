@@ -2,6 +2,7 @@ export default function CompliancePage() {
   return (
     <div className="container mx-auto px-4 py-24 max-w-4xl">
       <h1 className="text-4xl md:text-5xl font-bold text-slate-50 mb-8 tracking-tight">Compliance</h1>
+      <p className="text-slate-500 text-sm mb-8 italic">Last Updated: December 16, 2026</p>
       <div className="prose prose-invert prose-lg text-slate-300 max-w-none">
         <p>
           Knoxified provides tools to help customers meet their applicable legal obligations when using AI voice agents, automations, and customer communication features. This page explains how responsibility is divided between Knoxified and our customers, and what tools we provide to support compliant use.
@@ -26,6 +27,11 @@ export default function CompliancePage() {
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">3. TCPA, DNC, and Telemarketing Law</h2>
         <p>
           Customers using Voice Agents for outbound calling are responsible for ensuring they have a lawful basis to contact each recipient, in accordance with the U.S. Telephone Consumer Protection Act (TCPA), Telemarketing Sales Rule, and equivalent state or international laws. This includes obtaining and documenting consent where required, honoring do-not-call requests, and maintaining accurate suppression lists. See our <a href="/legal/ai-calling-guide" className="text-cyan-400 hover:text-cyan-300">AI Calling Guide</a> for practical guidance.
+        </p>
+
+        <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">3A. AI Disclosure and Call Recording</h2>
+        <p>
+          Customers control whether their Voice Agent tells callers it is an AI (an Agent Config setting) and whether calls are recorded. Many places require AI disclosure and the trend is toward requiring it more widely, which is why we provide the setting and recommend keeping it on; if a customer turns it off, they are responsible for ensuring their use is lawful without it. Call recording is off unless a customer enables it, and when it is on, callers are always told near the start of the call that it may be recorded. Customers are responsible for deciding which disclosures and consents the law requires for their business and their callers.
         </p>
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">4. Suppression Lists and Opt-Outs</h2>
