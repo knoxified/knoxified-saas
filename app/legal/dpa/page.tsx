@@ -2,6 +2,7 @@ export default function DPAPage() {
   return (
     <div className="container mx-auto px-4 py-24 max-w-4xl">
       <h1 className="text-4xl md:text-5xl font-bold text-slate-50 mb-8 tracking-tight">Data Processing Agreement</h1>
+      <p className="text-slate-500 text-sm mb-8 italic">Last Updated: December 16, 2026</p>
       <div className="prose prose-invert prose-lg text-slate-300 max-w-none">
         <p>
           This Data Processing Agreement (&quot;DPA&quot;) forms part of the Terms &amp; Conditions between Knoxified (&quot;Processor&quot;) and the customer (&quot;Controller&quot;) and applies where Knoxified processes personal data on the Controller&apos;s behalf in connection with the Services.
@@ -26,13 +27,13 @@ export default function DPAPage() {
         <p>Knoxified implements appropriate technical and organizational measures to protect personal data against unauthorized access, loss, or disclosure, consistent with our <a href="/legal/privacy" className="text-cyan-400 hover:text-cyan-300">Privacy Policy</a>.</p>
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">7. Sub-processors</h2>
-        <p>Knoxified may engage sub-processors (including cloud hosting, AI model, and telephony providers) to support delivery of the Services, and remains responsible for such sub-processors&apos; compliance with data protection obligations equivalent to those in this DPA.</p>
+        <p>Knoxified may engage sub-processors (including cloud hosting, AI model, and telephony providers) to support delivery of the Services, and remains responsible for such sub-processors&apos; compliance with data protection obligations equivalent to those in this DPA. A current list of sub-processors is available to the Controller on request at <a href="mailto:compliance@knoxified.org" className="text-cyan-400 hover:text-cyan-300">compliance@knoxified.org</a>.</p>
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">8. Data Subject Requests</h2>
         <p>Where Knoxified receives a request from a data subject relating to personal data processed on the Controller&apos;s behalf, Knoxified will notify the Controller and provide reasonable assistance in responding to that request.</p>
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">9. Data Breach Notification</h2>
-        <p>Knoxified will notify the Controller without undue delay after becoming aware of a personal data breach affecting the Controller&apos;s data, and will provide reasonably available information to assist the Controller in meeting its own notification obligations.</p>
+        <p>Knoxified will notify the Controller without undue delay, and where feasible within 72 hours, after becoming aware of a personal data breach affecting the Controller&apos;s data, and will provide reasonably available information to assist the Controller in meeting its own notification obligations.</p>
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">10. International Transfers</h2>
         <p>Where personal data is transferred outside the Controller&apos;s jurisdiction, Knoxified takes reasonable steps to ensure such transfers are subject to appropriate safeguards, consistent with our <a href="/legal/privacy" className="text-cyan-400 hover:text-cyan-300">Privacy Policy</a>.</p>
