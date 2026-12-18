@@ -2,7 +2,7 @@ export default function PrivacyPage() {
   return (
     <div className="container mx-auto px-4 py-24 max-w-4xl">
       <h1 className="text-4xl md:text-5xl font-bold text-slate-50 mb-8 tracking-tight">Privacy Policy</h1>
-      <p className="text-slate-500 text-sm mb-8 italic">Last Updated: November 14, 2026</p>
+      <p className="text-slate-500 text-sm mb-8 italic">Last Updated: December 16, 2026</p>
       <div className="prose prose-invert prose-lg text-slate-300 max-w-none">
         
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">1. Information We Collect</h2>
@@ -16,6 +16,9 @@ export default function PrivacyPage() {
           <li>Usage metrics and system activity</li>
           <li>API, webhook, and integration metadata</li>
           <li>Technical diagnostics, device, and browser information</li>
+          <li>Phone numbers and the content of calls and text messages handled through the Services</li>
+          <li>Conversations with our website chat assistant, including a name or email address if you choose to share one</li>
+          <li>Data from third-party accounts you connect, such as Google, as described in Section 3A</li>
         </ul>
         <p className="mt-4">Information may be collected directly from users, through integrations, or automatically through use of the Services.</p>
 
@@ -43,7 +46,11 @@ export default function PrivacyPage() {
           <li>Analytics and monitoring services</li>
           <li>Communication and email providers</li>
         </ul>
-        <p className="mt-4">Information may be shared only as reasonably necessary for service delivery, security, operations, legal compliance, or integration functionality.</p>
+        <p className="mt-4">Information may be shared only as reasonably necessary for service delivery, security, operations, legal compliance, or integration functionality. A current list of the main providers that process customer data is available on request at <a href="mailto:support@knoxified.org" className="text-cyan-400 hover:text-cyan-300">support@knoxified.org</a>.</p>
+
+        <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">3A. Google User Data</h2>
+        <p>If you connect a Google account, Knoxified accesses only the Google data needed for the integrations you enable: Google Calendar (to read your availability and to create or edit events when an appointment is booked) and Gmail (to write and send emails you ask us to send on your behalf). We cannot read your inbox. We use this data only to provide and improve those user-facing features for you. We do not sell it, use it for advertising, or use it to develop or train generalized AI or machine-learning models. Our team does not read it unless you ask us to, it is needed for security or support, or the law requires it. Where a feature needs an AI provider to process the data in order to work, it is sent only for that purpose.</p>
+        <p className="mt-4">Knoxified&apos;s use and transfer of information received from Google APIs to any other app adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:text-cyan-300">Google API Services User Data Policy</a>, including the Limited Use requirements. You can disconnect Google at any time from the Integrations page in your dashboard, or remove Knoxified&apos;s access in your Google Account settings.</p>
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">4. Billing & Subscription Processing</h2>
         <p>Subscription payments and billing operations may be processed through third-party payment providers or other authorized billing partners.</p>
@@ -52,7 +59,7 @@ export default function PrivacyPage() {
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">5. Data Retention</h2>
         <p>Information is retained only for as long as reasonably necessary for operational, security, contractual, legal, analytics, or compliance purposes.</p>
         <p className="mt-2">Certain logs, recordings, workflow metadata, and automation history may be retained temporarily to support debugging, abuse prevention, billing verification, and service reliability.</p>
-        <p className="mt-2">Retention periods may vary depending on the nature of the data and the Services used.</p>
+        <p className="mt-2">Retention periods may vary depending on the nature of the data and the Services used. After an account ends or a paid plan expires, we keep account and usage data for up to 60 days to allow reactivation or export, after which it may be permanently deleted. You can also ask us to delete your data at any time using the contact details in Section 14.</p>
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">6. Data Security</h2>
         <p>Knoxified implements reasonable technical and organizational safeguards designed to protect information against unauthorized access, misuse, disclosure, or destruction.</p>
@@ -76,8 +83,9 @@ export default function PrivacyPage() {
         <p className="mt-2">Knoxified is not intended to autonomously determine employment, lending, insurance, healthcare, housing, legal eligibility, or similar regulated decisions about a natural person.</p>
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">9. Cookies &amp; Tracking Technologies</h2>
-        <p>Our website and dashboard may use cookies and similar technologies to operate core functionality, keep you signed in, and understand aggregate usage patterns. Non-essential cookies (such as analytics) are only used with your consent where required by applicable law. You can control cookie preferences through your browser settings.</p>
-        <p className="mt-4">If you arrive through a partner or referral link, we store that partner&apos;s referral code and a random visitor identifier in a first-party cookie for up to 60 days. If you then create an account, we associate the referral with your account so the referring partner can be credited, any sign-up bonus or discount can be applied, and referral performance can be measured. This cookie contains no personal information, and you can delete it at any time through your browser settings.</p>
+        <p>Our website and dashboard use cookies and similar technologies to operate core functionality, keep you signed in, and understand aggregate usage patterns. This includes Google Tag Manager (which may load analytics tools such as Google Analytics) and our own first-party usage events, such as page views and sign-up steps, recorded against a random identifier stored in a cookie for up to 180 days. We do not currently show a cookie banner. We do not use advertising cookies, and you can block or delete cookies at any time through your browser settings.</p>
+        <p className="mt-4">Our website chat assistant stores your conversation, the page you were on, your approximate country and browser details, and any name or email address you choose to share, so we can answer your questions and follow up. Replies are generated by third-party AI model providers. Please do not share sensitive information in the chat.</p>
+        <p className="mt-4">If you arrive through a partner or referral link, we store that partner&apos;s referral code and a random visitor identifier in first-party cookies for up to 60 days. If you then create an account, we associate the referral with your account so the referring partner can be credited, any sign-up bonus or discount can be applied, and referral performance can be measured. This cookie contains no personal information, and you can delete it at any time through your browser settings.</p>
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">10. International Data Transfers</h2>
         <p>Knoxified operates internationally, and information may be processed or stored in countries other than your own, including where our hosting and infrastructure providers operate. Where required by applicable law, we take reasonable steps to ensure such transfers are subject to appropriate safeguards.</p>
@@ -97,7 +105,7 @@ export default function PrivacyPage() {
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">14. Contact</h2>
         <p>For privacy, security, or data-related inquiries:</p>
-        <p className="mt-2">📧 <a href="mailto:mara.adeyemi@knoxified.org" className="text-cyan-400 hover:text-cyan-300">mara.adeyemi@knoxified.org</a></p>
+        <p className="mt-2">📧 <a href="mailto:mara.adeyemi@knoxified.org" className="text-cyan-400 hover:text-cyan-300">mara.adeyemi@knoxified.org</a> or <a href="mailto:support@knoxified.org" className="text-cyan-400 hover:text-cyan-300">support@knoxified.org</a></p>
 
       </div>
     </div>
