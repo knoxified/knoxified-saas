@@ -6,7 +6,7 @@ import { track } from '@/lib/track';
 import { DESK_PATH } from '@/lib/desk-auth-path';
 
 // Links worth recording as call-to-action clicks.
-const CTA_RE = /^(\/get-started|\/create-account|\/pricing|\/contact)(\/|$|\?)|dashboard\.knoxified\.org/;
+const CTA_RE = /^(\/get-started|\/create-account|\/pricing|\/contact)(\/|$|\?)|dashboard\.knoxified\.app/;
 const SECTION_SELECTOR = 'h1, h2, [data-track-section]';
 const SKIP_INSIDE = 'nav, header, footer, aside, [data-no-track]';
 
@@ -117,7 +117,7 @@ export function SiteTracker() {
       if (!a || !href || !CTA_RE.test(href)) return;
       track('cta_click', {
         href: href.replace(/^https?:\/\/[^/]+/, '').slice(0, 100) || '/',
-        to_dashboard: /dashboard\.knoxified\.org/.test(href),
+        to_dashboard: /dashboard\.knoxified\.app/.test(href),
         label: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 40),
       });
     };
