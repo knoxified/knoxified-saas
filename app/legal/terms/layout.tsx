@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   title: 'Terms & Conditions — Knoxified',
   description: 'Review Knoxified’s terms and conditions for using the platform, services, and integrations.',
   alternates: {
-    canonical: 'https://knoxified.org/legal/terms',
+    canonical: 'https://knoxified.app/legal/terms',
   },
 };
 

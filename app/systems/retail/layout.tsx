@@ -3,11 +3,11 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: "AI Front Desk for Retail Stores | Knoxified",
   description: "Answer product, stock and store-hours calls automatically with a Knoxified voice agent for retail.",
-  alternates: { canonical: 'https://knoxified.org/systems/retail' },
+  alternates: { canonical: 'https://knoxified.app/systems/retail' },
   openGraph: {
     title: "AI Front Desk for Retail Stores | Knoxified",
     description: "Answer product, stock and store-hours calls automatically with a Knoxified voice agent for retail.",
-    url: 'https://knoxified.org/systems/retail',
+    url: 'https://knoxified.app/systems/retail',
     type: 'website',
   },
 };

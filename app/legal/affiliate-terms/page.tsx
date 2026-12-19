@@ -4,7 +4,7 @@ import { TERMS, TERMS_DATE, TERMS_VERSION, NOTICE_EMAIL } from './terms';
 export const metadata: Metadata = {
   title: 'Affiliate Program Terms — Knoxified',
   description: 'The terms that govern the Knoxified affiliate program: referrals, commission, payouts, promotion rules and more.',
-  alternates: { canonical: 'https://knoxified.org/legal/affiliate-terms' },
+  alternates: { canonical: 'https://knoxified.app/legal/affiliate-terms' },
 };
 
 function Clause({ label, text }: { label: string; text: string }) {

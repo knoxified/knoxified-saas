@@ -16,7 +16,7 @@ export default function HVACSystemPage() {
     provider: {
       '@type': 'Organization',
       name: 'Knoxified',
-      url: 'https://knoxified.org'
+      url: 'https://knoxified.app'
     }
   };
 

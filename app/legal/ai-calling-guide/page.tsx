@@ -58,7 +58,7 @@ export default function AICallingGuidePage() {
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">9. Questions</h2>
         <p>
-          For questions about this guide or your specific use case, contact <a href="mailto:compliance@knoxified.org" className="text-cyan-400 hover:text-cyan-300">compliance@knoxified.org</a>. See also our <a href="/legal/compliance" className="text-cyan-400 hover:text-cyan-300">Compliance page</a> and <a href="/legal/acceptable-use" className="text-cyan-400 hover:text-cyan-300">Acceptable Use Policy</a>.
+          For questions about this guide or your specific use case, contact <a href="mailto:compliance@knoxified.app" className="text-cyan-400 hover:text-cyan-300">compliance@knoxified.app</a>. See also our <a href="/legal/compliance" className="text-cyan-400 hover:text-cyan-300">Compliance page</a> and <a href="/legal/acceptable-use" className="text-cyan-400 hover:text-cyan-300">Acceptable Use Policy</a>.
         </p>
       </div>
     </div>

@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   title: 'Get Started — Knoxified',
   description: "Answer 3 quick questions and we'll configure your AI system. Takes less than 60 seconds.",
   alternates: {
-    canonical: 'https://knoxified.org/get-started',
+    canonical: 'https://knoxified.app/get-started',
   },
   robots: {
     index: false,

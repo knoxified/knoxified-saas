@@ -43,12 +43,12 @@ export default function AcceptableUsePage() {
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">5. Reporting Abuse</h2>
         <p>
-          If you believe you have received an unlawful or unwanted call, message, or communication from a Knoxified customer, please report it to <a href="mailto:compliance@knoxified.org" className="text-cyan-400 hover:text-cyan-300">compliance@knoxified.org</a> with as much detail as possible (date, time, phone number contacted, and nature of the communication). We investigate all reports and take action where warranted, including suspension or termination of the responsible account.
+          If you believe you have received an unlawful or unwanted call, message, or communication from a Knoxified customer, please report it to <a href="mailto:compliance@knoxified.app" className="text-cyan-400 hover:text-cyan-300">compliance@knoxified.app</a> with as much detail as possible (date, time, phone number contacted, and nature of the communication). We investigate all reports and take action where warranted, including suspension or termination of the responsible account.
         </p>
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">6. Contact</h2>
         <p>
-          To report abuse or ask questions about this policy, contact <a href="mailto:support@knoxified.org" className="text-cyan-400 hover:text-cyan-300">support@knoxified.org</a> or <a href="mailto:compliance@knoxified.org" className="text-cyan-400 hover:text-cyan-300">compliance@knoxified.org</a>.
+          To report abuse or ask questions about this policy, contact <a href="mailto:support@knoxified.app" className="text-cyan-400 hover:text-cyan-300">support@knoxified.app</a> or <a href="mailto:compliance@knoxified.app" className="text-cyan-400 hover:text-cyan-300">compliance@knoxified.app</a>.
         </p>
       </div>
     </div>

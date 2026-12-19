@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   title: 'Privacy Policy — Knoxified',
   description: 'Read Knoxified’s privacy policy and learn how customer data is handled across the platform.',
   alternates: {
-    canonical: 'https://knoxified.org/legal/privacy',
+    canonical: 'https://knoxified.app/legal/privacy',
   },
 };
 

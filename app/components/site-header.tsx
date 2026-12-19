@@ -27,7 +27,7 @@ function NavIcon({ name }: { name: string }) {
   );
 }
 
-const DASHBOARD_URL = 'https://dashboard.knoxified.org';
+const DASHBOARD_URL = 'https://dashboard.knoxified.app';
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);

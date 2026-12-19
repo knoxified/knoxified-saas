@@ -15,7 +15,7 @@ export default function EcommerceSystemPage() {
     provider: {
       '@type': 'Organization',
       name: 'Knoxified',
-      url: 'https://knoxified.org'
+      url: 'https://knoxified.app'
     }
   };
 

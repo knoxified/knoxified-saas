@@ -6,7 +6,7 @@
  * No Supabase auth required — the voice agent handles demo routing internally.
  */
 
-const VOICE_HOST = 'https://voice.knoxified.org';
+const VOICE_HOST = 'https://voice.knoxified.app';
 
 // ── µ-law codec (G.711) ───────────────────────────────────────────────────────
 

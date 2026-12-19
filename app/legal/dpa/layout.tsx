@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   title: 'Data Processing Agreement — Knoxified',
   description: 'Knoxified\'s Data Processing Agreement (DPA), governing how we process personal data on behalf of our customers.',
   alternates: {
-    canonical: 'https://knoxified.org/legal/dpa',
+    canonical: 'https://knoxified.app/legal/dpa',
   },
 };
 

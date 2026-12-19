@@ -5,14 +5,14 @@
 Knoxified is a software platform with a dashboard where businesses manage their voice agent, call activity and automations. It is not related to other products or sites with similar names.
 
 ## Key pages
-- [Home](https://knoxified.org): what Knoxified does
-- [AI systems by industry](https://knoxified.org/systems): voice agent systems for dental, real estate, legal, fitness, HVAC, plumbing, hotels and more
-- [Automations](https://knoxified.org/automations): lead outreach, appointment booking and follow-up automations
-- [Pricing](https://knoxified.org/pricing)
-- [About](https://knoxified.org/about)
-- [Contact](https://knoxified.org/contact): support@knoxified.org
+- [Home](https://knoxified.app): what Knoxified does
+- [AI systems by industry](https://knoxified.app/systems): voice agent systems for dental, real estate, legal, fitness, HVAC, plumbing, hotels and more
+- [Automations](https://knoxified.app/automations): lead outreach, appointment booking and follow-up automations
+- [Pricing](https://knoxified.app/pricing)
+- [About](https://knoxified.app/about)
+- [Contact](https://knoxified.app/contact): support@knoxified.app
 
 ## Policies
-- [Privacy](https://knoxified.org/legal/privacy)
-- [Terms](https://knoxified.org/legal/terms)
-- [AI calling guide](https://knoxified.org/legal/ai-calling-guide)
+- [Privacy](https://knoxified.app/legal/privacy)
+- [Terms](https://knoxified.app/legal/terms)
+- [AI calling guide](https://knoxified.app/legal/ai-calling-guide)

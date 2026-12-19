@@ -15,7 +15,7 @@ type ChatMessage = { role: "user" | "assistant"; content: string };
 type BotReply = { reply: string; unanswered: boolean; question: string; askEmail: boolean; visitorName: string };
 
 const FALLBACK_TEXT =
-  "I'm having trouble connecting right now. You can start a free trial directly, or email support@knoxified.org and the team will reply.";
+  "I'm having trouble connecting right now. You can start a free trial directly, or email support@knoxified.app and the team will reply.";
 
 // Accept only something that plausibly is a first name.
 function cleanName(v: unknown): string {
@@ -202,7 +202,7 @@ export async function POST(req: NextRequest) {
 
     if (session && session.userMessages >= MAX_USER_MESSAGES_PER_SESSION) {
       return NextResponse.json({
-        text: "We've covered a lot here. For anything further, email support@knoxified.org and the team will reply.",
+        text: "We've covered a lot here. For anything further, email support@knoxified.app and the team will reply.",
         sessionId: session.id,
         askEmail: true,
       });

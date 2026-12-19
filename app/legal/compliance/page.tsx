@@ -51,7 +51,7 @@ export default function CompliancePage() {
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">7. Reporting a Concern</h2>
         <p>
-          If you believe a Knoxified customer has contacted you unlawfully or without consent, or if you have a compliance question, contact <a href="mailto:compliance@knoxified.org" className="text-cyan-400 hover:text-cyan-300">compliance@knoxified.org</a>. We investigate all reports.
+          If you believe a Knoxified customer has contacted you unlawfully or without consent, or if you have a compliance question, contact <a href="mailto:compliance@knoxified.app" className="text-cyan-400 hover:text-cyan-300">compliance@knoxified.app</a>. We investigate all reports.
         </p>
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">8. Related Policies</h2>

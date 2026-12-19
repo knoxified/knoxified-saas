@@ -27,7 +27,7 @@ export default function DPAPage() {
         <p>Knoxified implements appropriate technical and organizational measures to protect personal data against unauthorized access, loss, or disclosure, consistent with our <a href="/legal/privacy" className="text-cyan-400 hover:text-cyan-300">Privacy Policy</a>.</p>
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">7. Sub-processors</h2>
-        <p>Knoxified may engage sub-processors (including cloud hosting, AI model, and telephony providers) to support delivery of the Services, and remains responsible for such sub-processors&apos; compliance with data protection obligations equivalent to those in this DPA. A current list of sub-processors is available to the Controller on request at <a href="mailto:compliance@knoxified.org" className="text-cyan-400 hover:text-cyan-300">compliance@knoxified.org</a>.</p>
+        <p>Knoxified may engage sub-processors (including cloud hosting, AI model, and telephony providers) to support delivery of the Services, and remains responsible for such sub-processors&apos; compliance with data protection obligations equivalent to those in this DPA. A current list of sub-processors is available to the Controller on request at <a href="mailto:compliance@knoxified.app" className="text-cyan-400 hover:text-cyan-300">compliance@knoxified.app</a>.</p>
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">8. Data Subject Requests</h2>
         <p>Where Knoxified receives a request from a data subject relating to personal data processed on the Controller&apos;s behalf, Knoxified will notify the Controller and provide reasonable assistance in responding to that request.</p>
@@ -42,7 +42,7 @@ export default function DPAPage() {
         <p>Upon termination of the Services, Knoxified will delete or return personal data processed on the Controller&apos;s behalf in accordance with the retention terms described in our <a href="/legal/terms" className="text-cyan-400 hover:text-cyan-300">Terms &amp; Conditions</a> and <a href="/legal/privacy" className="text-cyan-400 hover:text-cyan-300">Privacy Policy</a>, except where retention is required by law.</p>
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">12. Contact</h2>
-        <p>For questions about this DPA, or to request a countersigned copy for your records, contact <a href="mailto:compliance@knoxified.org" className="text-cyan-400 hover:text-cyan-300">compliance@knoxified.org</a>.</p>
+        <p>For questions about this DPA, or to request a countersigned copy for your records, contact <a href="mailto:compliance@knoxified.app" className="text-cyan-400 hover:text-cyan-300">compliance@knoxified.app</a>.</p>
       </div>
     </div>
   );

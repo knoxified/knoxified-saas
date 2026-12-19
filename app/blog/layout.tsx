@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   title: 'Blog — Knoxified',
   description: 'Read insights, automation ideas, and practical guidance for growing businesses using AI systems.',
   alternates: {
-    canonical: 'https://knoxified.org/blog',
+    canonical: 'https://knoxified.app/blog',
   },
 };
 

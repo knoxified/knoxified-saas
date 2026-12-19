@@ -3,11 +3,11 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: "AI Dispatcher for Plumbing Companies | Knoxified",
   description: "24/7 emergency triage and technician scheduling for plumbers with a Knoxified voice agent that never misses a call.",
-  alternates: { canonical: 'https://knoxified.org/systems/plumbing' },
+  alternates: { canonical: 'https://knoxified.app/systems/plumbing' },
   openGraph: {
     title: "AI Dispatcher for Plumbing Companies | Knoxified",
     description: "24/7 emergency triage and technician scheduling for plumbers with a Knoxified voice agent that never misses a call.",
-    url: 'https://knoxified.org/systems/plumbing',
+    url: 'https://knoxified.app/systems/plumbing',
     type: 'website',
   },
 };

@@ -47,7 +47,7 @@ export default function TermsPage() {
           <li><strong>4.3.</strong> By subscribing, Users authorize recurring charges through our payment processor. Payments are handled by third-party payment processors that we select from time to time, and the processor may change without affecting your subscription. Your purchase is subject to the applicable processor&apos;s own terms and payment rules in addition to these Terms, and the processor may verify payment details and handle payment-related compliance, billing support, and dispute handling on our behalf.</li>
           <li><strong>4.4.</strong> Third-party costs including API usage, telephony charges, hosting fees, model usage fees, and infrastructure costs may apply separately and are disclosed at the time of purchase where applicable.</li>
           <li><strong>4.5.</strong> Failure to complete payment may result in suspension, limitation, or termination of Services.</li>
-          <li><strong>4.6.</strong> Users may cancel a subscription at any time by contacting <a href="mailto:support@knoxified.org" className="text-cyan-400 hover:text-cyan-300">support@knoxified.org</a>. Cancellation takes effect at the end of the current billing period, and no further charges will be made. Refund eligibility is governed by our Refund Policy.</li>
+          <li><strong>4.6.</strong> Users may cancel a subscription at any time by contacting <a href="mailto:support@knoxified.app" className="text-cyan-400 hover:text-cyan-300">support@knoxified.app</a>. Cancellation takes effect at the end of the current billing period, and no further charges will be made. Refund eligibility is governed by our Refund Policy.</li>
           <li><strong>4.7.</strong> If a paid plan is not renewed, it ends when the billing period ends. After the grace period shown in your dashboard, the account moves to the free Trial Package with its lower limits, and automations are paused until you renew or choose a plan. Your data is retained as described in Section 14.3.</li>
         </ul>
 
@@ -137,7 +137,7 @@ export default function TermsPage() {
         <ul className="list-none space-y-4">
           <li><strong>14.1.</strong> Users may stop using the Services at any time.</li>
           <li><strong>14.2.</strong> Knoxified may suspend or terminate Services for violations of these Terms, fraud, abuse, security risks, or non-payment.</li>
-          <li><strong>14.3.</strong> Upon termination, access to certain systems, automations, dashboards, or stored data may be restricted or removed. Knoxified retains account and usage data for up to 60 days following termination or plan expiry to allow for reactivation or data export requests, after which it may be permanently deleted. You may also request deletion at any time by emailing support@knoxified.org, and we will action it within a reasonable time, except where longer retention is required by law.</li>
+          <li><strong>14.3.</strong> Upon termination, access to certain systems, automations, dashboards, or stored data may be restricted or removed. Knoxified retains account and usage data for up to 60 days following termination or plan expiry to allow for reactivation or data export requests, after which it may be permanently deleted. You may also request deletion at any time by emailing support@knoxified.app, and we will action it within a reasonable time, except where longer retention is required by law.</li>
         </ul>
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">15. Changes to Terms</h2>
@@ -155,8 +155,8 @@ export default function TermsPage() {
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">17. Contact Information</h2>
         <p>For questions regarding these Terms:</p>
-        <p className="mt-2">📧 <a href="mailto:support@knoxified.org" className="text-cyan-400 hover:text-cyan-300">support@knoxified.org</a></p>
-        <p className="mt-1">🌐 <a href="https://knoxified.org" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:text-cyan-300">https://knoxified.org</a></p>
+        <p className="mt-2">📧 <a href="mailto:support@knoxified.app" className="text-cyan-400 hover:text-cyan-300">support@knoxified.app</a></p>
+        <p className="mt-1">🌐 <a href="https://knoxified.app" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:text-cyan-300">https://knoxified.app</a></p>
 
       </div>
     </div>

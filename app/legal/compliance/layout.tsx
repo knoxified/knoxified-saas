@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   title: 'Compliance — Knoxified',
   description: 'How Knoxified supports lawful, compliant use of AI voice calling, automation, and customer communication.',
   alternates: {
-    canonical: 'https://knoxified.org/legal/compliance',
+    canonical: 'https://knoxified.app/legal/compliance',
   },
 };
 

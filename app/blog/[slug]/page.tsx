@@ -203,8 +203,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: `${post.title} | Knoxified`,
     description,
-    alternates: { canonical: `https://knoxified.org/blog/${slug}` },
-    openGraph: { title: post.title, description, url: `https://knoxified.org/blog/${slug}`, type: 'article' },
+    alternates: { canonical: `https://knoxified.app/blog/${slug}` },
+    openGraph: { title: post.title, description, url: `https://knoxified.app/blog/${slug}`, type: 'article' },
   };
 }
 
@@ -222,9 +222,9 @@ export default async function BlogPostPage({ params }: BlogPostProps) {
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
     headline: post.title,
-    author: { '@type': 'Organization', name: 'Knoxified', url: 'https://knoxified.org' },
-    publisher: { '@type': 'Organization', name: 'Knoxified', url: 'https://knoxified.org' },
-    mainEntityOfPage: `https://knoxified.org/blog/${resolvedParams.slug}`,
+    author: { '@type': 'Organization', name: 'Knoxified', url: 'https://knoxified.app' },
+    publisher: { '@type': 'Organization', name: 'Knoxified', url: 'https://knoxified.app' },
+    mainEntityOfPage: `https://knoxified.app/blog/${resolvedParams.slug}`,
   };
 
   return (

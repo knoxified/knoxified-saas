@@ -6,8 +6,8 @@ import { supabaseAdmin } from "@/src/lib/supabase-admin";
 // break a page; invalid, bot or unknown events are silently dropped.
 
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
-const ALLOWED_HOSTS = new Set(["knoxified.org", "www.knoxified.org", "dashboard.knoxified.org"]);
-const ALLOWED_ORIGINS = new Set(["https://knoxified.org", "https://www.knoxified.org", "https://dashboard.knoxified.org"]);
+const ALLOWED_HOSTS = new Set(["knoxified.app", "www.knoxified.app", "dashboard.knoxified.app"]);
+const ALLOWED_ORIGINS = new Set(["https://knoxified.app", "https://www.knoxified.app", "https://dashboard.knoxified.app"]);
 const ALLOWED_EVENTS = new Set([
   "page_view",
   "cta_click",

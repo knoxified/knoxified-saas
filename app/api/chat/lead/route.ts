@@ -40,7 +40,7 @@ export async function POST(req: NextRequest) {
       .eq("session_id", sessionId)
       .eq("kind", "email");
     if ((count ?? 0) >= MAX_LEADS_PER_SESSION) {
-      return NextResponse.json({ ok: false, error: "Too many requests. Please email support@knoxified.org." }, { status: 429 });
+      return NextResponse.json({ ok: false, error: "Too many requests. Please email support@knoxified.app." }, { status: 429 });
     }
 
     // Attach the visitor's most recent unanswered question so the lead has context.

@@ -3,11 +3,11 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: "AI Candidate Engagement for Recruiters | Knoxified",
   description: "Screen candidates, schedule interviews and keep talent warm with a Knoxified voice agent for recruitment teams.",
-  alternates: { canonical: 'https://knoxified.org/systems/recruitment' },
+  alternates: { canonical: 'https://knoxified.app/systems/recruitment' },
   openGraph: {
     title: "AI Candidate Engagement for Recruiters | Knoxified",
     description: "Screen candidates, schedule interviews and keep talent warm with a Knoxified voice agent for recruitment teams.",
-    url: 'https://knoxified.org/systems/recruitment',
+    url: 'https://knoxified.app/systems/recruitment',
     type: 'website',
   },
 };

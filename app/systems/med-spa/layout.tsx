@@ -3,11 +3,11 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: "AI Booking Agent for Med Spas | Knoxified",
   description: "Fill your treatment calendar. Knoxified answers every call, books consultations and sends reminders for med spas.",
-  alternates: { canonical: 'https://knoxified.org/systems/med-spa' },
+  alternates: { canonical: 'https://knoxified.app/systems/med-spa' },
   openGraph: {
     title: "AI Booking Agent for Med Spas | Knoxified",
     description: "Fill your treatment calendar. Knoxified answers every call, books consultations and sends reminders for med spas.",
-    url: 'https://knoxified.org/systems/med-spa',
+    url: 'https://knoxified.app/systems/med-spa',
     type: 'website',
   },
 };

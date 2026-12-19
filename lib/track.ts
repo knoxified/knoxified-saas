@@ -25,7 +25,7 @@ function visitorId(): string {
   if (!id) {
     id = UUID();
     const host = window.location.hostname;
-    const domain = host === 'knoxified.org' || host.endsWith('.knoxified.org') ? '; domain=.knoxified.org' : '';
+    const domain = host === 'knoxified.app' || host.endsWith('.knoxified.app') ? '; domain=.knoxified.app' : '';
     const secure = window.location.protocol === 'https:' ? '; Secure' : '';
     document.cookie = `${COOKIE}=${encodeURIComponent(id)}; max-age=${MAX_AGE}; path=/${domain}; SameSite=Lax${secure}`;
   }

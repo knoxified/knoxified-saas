@@ -21,7 +21,7 @@ export default function AboutPage() {
                 title: "Founder & Lead System Architect",
                 bio: "My name is Knox. I lead all strategic and technical operations, personally overseeing agent design, automation quality, and performance metrics. Every solution deployed reflects the exacting standards — ensuring only qualified clients experience the full impact of Knoxified’s systems.",
                 coreValue: "High-leverage, precision-engineered systems that turn complex workflows into automated, scalable operations.",
-                email: "knox@knoxified.org",
+                email: "knox@knoxified.app",
                 image: "/knox.png"
               },
               {
@@ -29,7 +29,7 @@ export default function AboutPage() {
                 title: "Technical Director",
                 bio: "Hi, my name's Mara and i oversee the engineering backbone of Knoxified’s AI and voice agent infrastructure. With deep technical range, i ensures every deployment is stable, optimized, and future-ready — enabling clients to run lean, efficient, always-on operations.",
                 coreValue: "Engineering excellence that guarantees system reliability at scale.",
-                email: "maraadeyemi@knoxified.org",
+                email: "maraadeyemi@knoxified.app",
                 image: "/mara.png"
               },
               {
@@ -37,7 +37,7 @@ export default function AboutPage() {
                 title: "Director of Client Enablement",
                 bio: "Hi, I am Tomi by name. I champion client success end-to-end, ensuring smooth onboarding, seamless adoption, and long-term performance across all automation assets. I translate client goals into clear delivery pathways and keeps satisfaction metrics consistently high.",
                 coreValue: "Proactive guidance and white-glove support that maximizes automation outcomes.",
-                email: "tomi.p@knoxified.org",
+                email: "tomi.p@knoxified.app",
                 image: "/tomi.png"
               },
               {
@@ -45,7 +45,7 @@ export default function AboutPage() {
                 title: "Voice Intelligence Lead",
                 bio: "Hi, i'm Adrian. I'm tasked with the architect of Knoxified’s advanced voice agent experiences, blending conversational AI, human-centric UX, and business logic to create agents that perform with clarity, efficiency, and brand alignment.",
                 coreValue: "High-conversion voice flows that reduce load, boost retention, and elevate customer experience.",
-                email: "adrian.cole@knoxified.org",
+                email: "adrian.cole@knoxified.app",
                 image: "/adrian.png"
               }
             ].map((member, i) => (

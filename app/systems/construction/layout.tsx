@@ -3,11 +3,11 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: "AI Phone Agent for Construction Companies | Knoxified",
   description: "Never lose a bid to a missed call. Knoxified answers inquiries, qualifies projects and books site visits while your crew is on the job.",
-  alternates: { canonical: 'https://knoxified.org/systems/construction' },
+  alternates: { canonical: 'https://knoxified.app/systems/construction' },
   openGraph: {
     title: "AI Phone Agent for Construction Companies | Knoxified",
     description: "Never lose a bid to a missed call. Knoxified answers inquiries, qualifies projects and books site visits while your crew is on the job.",
-    url: 'https://knoxified.org/systems/construction',
+    url: 'https://knoxified.app/systems/construction',
     type: 'website',
   },
 };

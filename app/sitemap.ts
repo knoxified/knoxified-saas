@@ -1,6 +1,6 @@
 import { MetadataRoute } from 'next';
 
-const BASE = 'https://knoxified.org';
+const BASE = 'https://knoxified.app';
 const UPDATED = new Date('2026-11-09');
 
 const core = ['', '/systems', '/automations', '/pricing', '/about', '/contact', '/blog'];

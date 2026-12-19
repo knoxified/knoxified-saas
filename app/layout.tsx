@@ -10,11 +10,11 @@ import './globals.css';
 const inter = Inter({ subsets: ['latin'], display: 'swap' });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://knoxified.org'),
+  metadataBase: new URL('https://knoxified.app'),
   title: 'Knoxified — AI Voice Agents & Automation for Service Businesses',
   description: 'Knoxified builds AI voice agents and workflow automations that answer calls, book appointments and follow up with leads for dental, real estate, legal, fitness and other service businesses.',
   alternates: {
-    canonical: 'https://knoxified.org',
+    canonical: 'https://knoxified.app',
   },
   applicationName: 'Knoxified',
   openGraph: {
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     title: 'Knoxified — AI Voice Agents & Automation for Service Businesses',
     description: 'Knoxified builds AI voice agents and workflow automations that answer calls, book appointments and follow up with leads for dental, real estate, legal, fitness and other service businesses.',
     type: 'website',
-    url: 'https://knoxified.org',
+    url: 'https://knoxified.app',
   },
   twitter: {
     card: 'summary_large_image',
@@ -41,29 +41,29 @@ const jsonLd = {
   '@graph': [
     {
       '@type': 'Organization',
-      '@id': 'https://knoxified.org/#organization',
+      '@id': 'https://knoxified.app/#organization',
       name: 'Knoxified',
-      url: 'https://knoxified.org',
-      logo: 'https://knoxified.org/logo.png',
-      email: 'support@knoxified.org',
+      url: 'https://knoxified.app',
+      logo: 'https://knoxified.app/logo.png',
+      email: 'support@knoxified.app',
       description: 'Knoxified builds AI voice agents and workflow automations that answer calls, book appointments and follow up with leads for dental, real estate, legal, fitness and other service businesses.',
     },
     {
       '@type': 'WebSite',
-      '@id': 'https://knoxified.org/#website',
-      url: 'https://knoxified.org',
+      '@id': 'https://knoxified.app/#website',
+      url: 'https://knoxified.app',
       name: 'Knoxified',
-      publisher: { '@id': 'https://knoxified.org/#organization' },
+      publisher: { '@id': 'https://knoxified.app/#organization' },
     },
     {
       '@type': 'SoftwareApplication',
-      '@id': 'https://knoxified.org/#software',
+      '@id': 'https://knoxified.app/#software',
       name: 'Knoxified',
       applicationCategory: 'BusinessApplication',
       operatingSystem: 'Web',
-      url: 'https://knoxified.org',
+      url: 'https://knoxified.app',
       description: 'Knoxified builds AI voice agents and workflow automations that answer calls, book appointments and follow up with leads for dental, real estate, legal, fitness and other service businesses.',
-      publisher: { '@id': 'https://knoxified.org/#organization' },
+      publisher: { '@id': 'https://knoxified.app/#organization' },
     },
   ],
 };
@@ -110,7 +110,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               </div>
               <p className="text-sm text-slate-400 font-medium whitespace-pre-wrap">Automations with a Soul.</p>
               <div className="text-sm text-slate-400 mt-2">
-                Contact: <a href="mailto:support@knoxified.org" className="hover:text-cyan-400 transition-colors">support@knoxified.org</a>
+                Contact: <a href="mailto:support@knoxified.app" className="hover:text-cyan-400 transition-colors">support@knoxified.app</a>
               </div>
             </div>
             
@@ -120,7 +120,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <Link href="/systems" className="hover:text-cyan-400 transition-colors">Systems</Link>
                 <Link href="/automations" className="hover:text-cyan-400 transition-colors">Automations</Link>
                 <Link href="/pricing" className="hover:text-cyan-400 transition-colors">Pricing</Link>
-                <a href="https://dashboard.knoxified.org" target="_blank" rel="noopener noreferrer" className="hover:text-cyan-400 transition-colors">Dashboard</a>
+                <a href="https://dashboard.knoxified.app" target="_blank" rel="noopener noreferrer" className="hover:text-cyan-400 transition-colors">Dashboard</a>
               </div>
               
               <div className="flex flex-col gap-3 text-sm text-slate-300">

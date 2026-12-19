@@ -67,7 +67,7 @@ function Login({ onDone }: { onDone: () => void }) {
     const { status } = await api('login', { password: pw });
     if (status === 200) {
       // Marks this browser as "internal" so your own visits never count in the funnel.
-      document.cookie = 'kx_internal=1; max-age=31536000; path=/; domain=.knoxified.org; SameSite=Lax; Secure';
+      document.cookie = 'kx_internal=1; max-age=31536000; path=/; domain=.knoxified.app; SameSite=Lax; Secure';
       onDone();
     } else { setErr(true); setBusy(false); }
   };

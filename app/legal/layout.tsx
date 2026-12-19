@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   title: 'Legal — Knoxified',
   description: 'View Knoxified legal information, privacy policy, terms, and refund policy.',
   alternates: {
-    canonical: 'https://knoxified.org/legal',
+    canonical: 'https://knoxified.app/legal',
   },
 };
 

@@ -15,14 +15,14 @@ export default function RefundsPage() {
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">2. Subscription Billing</h2>
         <ul className="list-none space-y-4">
           <li><strong>2.1.</strong> Subscription fees are generally non-refundable once a billing cycle has started.</li>
-          <li><strong>2.2.</strong> Cancelling a subscription (by contacting <a href="mailto:support@knoxified.org" className="text-cyan-400 hover:underline">support@knoxified.org</a>) stops future renewals but does not automatically generate refunds for the active billing period.</li>
+          <li><strong>2.2.</strong> Cancelling a subscription (by contacting <a href="mailto:support@knoxified.app" className="text-cyan-400 hover:underline">support@knoxified.app</a>) stops future renewals but does not automatically generate refunds for the active billing period.</li>
           <li><strong>2.3.</strong> Users remain responsible for charges incurred before cancellation.</li>
         </ul>
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">2A. Trial-to-Paid Conversion</h2>
         <ul className="list-none space-y-4">
           <li><strong>2A.1.</strong> Our free Trial Package does not require payment details and does not convert automatically into a paid plan, so no trial-conversion charge applies to it.</li>
-          <li><strong>2A.2.</strong> If we ever offer a trial that requires payment details and it converts into a paid subscription and this is the first charge on your account, you may request a full refund of that charge within 7 days of the charge date by contacting <a href="mailto:support@knoxified.org" className="text-cyan-400 hover:text-cyan-300">support@knoxified.org</a>.</li>
+          <li><strong>2A.2.</strong> If we ever offer a trial that requires payment details and it converts into a paid subscription and this is the first charge on your account, you may request a full refund of that charge within 7 days of the charge date by contacting <a href="mailto:support@knoxified.app" className="text-cyan-400 hover:text-cyan-300">support@knoxified.app</a>.</li>
           <li><strong>2A.3.</strong> This one-time conversion refund does not apply to any subsequent renewal charges, which are governed by Section 2.1 above.</li>
           <li><strong>2A.4.</strong> To avoid conversion to a paid plan, cancel before your trial period ends, as described in Section 4.6 of our Terms &amp; Conditions.</li>
         </ul>
@@ -57,8 +57,8 @@ export default function RefundsPage() {
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">8. Contact</h2>
         <p>Refund-related inquiries:</p>
-        <p className="mt-2">📧 <a href="mailto:support@knoxified.org" className="text-cyan-400 hover:text-cyan-300">support@knoxified.org</a></p>
-        <p className="mt-1">🌐 <a href="https://knoxified.org" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:text-cyan-300">https://knoxified.org</a></p>
+        <p className="mt-2">📧 <a href="mailto:support@knoxified.app" className="text-cyan-400 hover:text-cyan-300">support@knoxified.app</a></p>
+        <p className="mt-1">🌐 <a href="https://knoxified.app" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:text-cyan-300">https://knoxified.app</a></p>
 
       </div>
     </div>

@@ -22,7 +22,7 @@ const FUNNEL_EVENTS = [
   "signup_started", "signup_invalid", "signup_submit", "signup_success", "signup_error",
   "onboarding_step", "onboarding_complete", "onboarding_no_session", "onboarding_dashboard_click", "chat_open", "chat_lead",
 ];
-const DASH_HOST = "dashboard.knoxified.org";
+const DASH_HOST = "dashboard.knoxified.app";
 
 // Loads events of the given kinds (optionally one page only). PostgREST returns at most 1000 rows per request.
 async function loadEvents(days: number, events: string[], opts: { path?: string; marketingOnly?: boolean } = {}): Promise<{ rows: Row[]; capped: boolean }> {
@@ -52,7 +52,7 @@ const top = (m: Map<string, number>, n = 8) =>
 const bump = (m: Map<string, number>, k: string) => m.set(k, (m.get(k) ?? 0) + 1);
 
 function buildFunnel(rows: Row[]) {
-  const DASH = "dashboard.knoxified.org";
+  const DASH = "dashboard.knoxified.app";
   const visitors = (pred: (r: Row) => boolean) => new Set(rows.filter(pred).map((r) => r.visitor_id)).size;
   const pv = (p: string) => (r: Row) => r.event === "page_view" && r.host !== DASH && (r.path ?? "").startsWith(p);
   const ev = (e: string) => (r: Row) => r.event === e;

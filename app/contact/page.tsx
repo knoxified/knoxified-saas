@@ -19,7 +19,7 @@ export default function ContactPage() {
     setIsSubmitting(true);
     
     try {
-      const mailtoLink = `mailto:support@knoxified.org?subject=New Message from ${encodeURIComponent(formData.name)}&body=${encodeURIComponent(
+      const mailtoLink = `mailto:support@knoxified.app?subject=New Message from ${encodeURIComponent(formData.name)}&body=${encodeURIComponent(
         `Name: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`
       )}`;
       
@@ -27,7 +27,7 @@ export default function ContactPage() {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          to: 'support@knoxified.org',
+          to: 'support@knoxified.app',
           from: formData.email,
           name: formData.name,
           message: formData.message,
@@ -76,8 +76,8 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <h4 className="font-semibold text-slate-50 mb-1">Email</h4>
-                  <a href="mailto:support@knoxified.org" className="text-cyan-400 hover:text-cyan-300 transition-colors break-all">
-                    support@knoxified.org
+                  <a href="mailto:support@knoxified.app" className="text-cyan-400 hover:text-cyan-300 transition-colors break-all">
+                    support@knoxified.app
                   </a>
                 </div>
               </div>

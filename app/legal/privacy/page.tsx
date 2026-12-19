@@ -46,7 +46,7 @@ export default function PrivacyPage() {
           <li>Analytics and monitoring services</li>
           <li>Communication and email providers</li>
         </ul>
-        <p className="mt-4">Information may be shared only as reasonably necessary for service delivery, security, operations, legal compliance, or integration functionality. A current list of the main providers that process customer data is available on request at <a href="mailto:support@knoxified.org" className="text-cyan-400 hover:text-cyan-300">support@knoxified.org</a>.</p>
+        <p className="mt-4">Information may be shared only as reasonably necessary for service delivery, security, operations, legal compliance, or integration functionality. A current list of the main providers that process customer data is available on request at <a href="mailto:support@knoxified.app" className="text-cyan-400 hover:text-cyan-300">support@knoxified.app</a>.</p>
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">3A. Google User Data</h2>
         <p>If you connect a Google account, Knoxified accesses only the Google data needed for the integrations you enable: Google Calendar (to read your availability and to create or edit events when an appointment is booked) and Gmail (to write and send emails you ask us to send on your behalf). We cannot read your inbox. We use this data only to provide and improve those user-facing features for you. We do not sell it, use it for advertising, or use it to develop or train generalized AI or machine-learning models. Our team does not read it unless you ask us to, it is needed for security or support, or the law requires it. Where a feature needs an AI provider to process the data in order to work, it is sent only for that purpose.</p>
@@ -105,7 +105,7 @@ export default function PrivacyPage() {
 
         <h2 className="text-2xl font-bold text-slate-50 mt-12 mb-4">14. Contact</h2>
         <p>For privacy, security, or data-related inquiries:</p>
-        <p className="mt-2">📧 <a href="mailto:mara.adeyemi@knoxified.org" className="text-cyan-400 hover:text-cyan-300">mara.adeyemi@knoxified.org</a> or <a href="mailto:support@knoxified.org" className="text-cyan-400 hover:text-cyan-300">support@knoxified.org</a></p>
+        <p className="mt-2">📧 <a href="mailto:mara.adeyemi@knoxified.app" className="text-cyan-400 hover:text-cyan-300">mara.adeyemi@knoxified.app</a> or <a href="mailto:support@knoxified.app" className="text-cyan-400 hover:text-cyan-300">support@knoxified.app</a></p>
 
       </div>
     </div>

@@ -14,7 +14,7 @@ export default function RestaurantSystemPage() {
     provider: {
       '@type': 'Organization',
       name: 'Knoxified',
-      url: 'https://knoxified.org'
+      url: 'https://knoxified.app'
     }
   };
 

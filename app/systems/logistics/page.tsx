@@ -17,7 +17,7 @@ export default function LogisticsSystemPage() {
     provider: {
       '@type': 'Organization',
       name: 'Knoxified',
-      url: 'https://knoxified.org'
+      url: 'https://knoxified.app'
     }
   };
 

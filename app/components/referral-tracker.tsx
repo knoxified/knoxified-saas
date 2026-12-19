@@ -4,7 +4,7 @@ import { useEffect } from 'react';
 import { supabase } from '@/src/lib/supabase';
 
 // Partner referral capture: ?ref=<code> -> first-touch cookie (60 days) shared across
-// *.knoxified.org, plus one visit row in partner_leads. The signup page reads the cookies.
+// *.knoxified.app, plus one visit row in partner_leads. The signup page reads the cookies.
 const REF_RE = /^[a-z0-9_-]{3,40}$/;
 const MAX_AGE = 60 * 60 * 24 * 60;
 
@@ -15,7 +15,7 @@ function getCookie(name: string): string | null {
 
 function setCookie(name: string, value: string) {
   const host = window.location.hostname;
-  const domain = host === 'knoxified.org' || host.endsWith('.knoxified.org') ? '; domain=.knoxified.org' : '';
+  const domain = host === 'knoxified.app' || host.endsWith('.knoxified.app') ? '; domain=.knoxified.app' : '';
   const secure = window.location.protocol === 'https:' ? '; Secure' : '';
   document.cookie = `${name}=${encodeURIComponent(value)}; max-age=${MAX_AGE}; path=/${domain}; SameSite=Lax${secure}`;
 }
